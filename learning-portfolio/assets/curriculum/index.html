@@ -10,6 +10,39 @@
     </title>
     <link rel="stylesheet" href="../portfolio.css" />
     <style>
+      .curr-overview {
+        margin: 20px 0 24px;
+        padding: 16px 0;
+        border-top: 2px solid #214f9a;
+        border-bottom: 1px solid #cdd8e9;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      .curr-overview h2 {
+        font-size: 1.15rem;
+        margin: 0 0 10px;
+      }
+      .curr-overview ul {
+        margin: 0;
+        padding-left: 1.3em;
+      }
+      .curr-overview li {
+        margin: 0 0 8px;
+        line-height: 1.5;
+      }
+      .curr-overview li:last-child {
+        margin-bottom: 0;
+      }
+      .curr-overview a {
+        color: #214f9a;
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+      }
+      .curr-overview a:focus-visible {
+        outline: 2px solid #214f9a;
+        outline-offset: 3px;
+      }
+
       .curr-grid {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -215,10 +248,46 @@
           (2014–2017)
         </p>
         <p class="lead">
-          Designing and delivering learning that connects theory, technical
-          practice, independent enquiry and professional development across
-          undergraduate and postgraduate education.
+          I designed and delivered undergraduate and postgraduate learning
+          that connects theory, technical practice and independent enquiry.
         </p>
+        <div class="curr-overview" aria-labelledby="curr-overview-heading">
+          <h2 id="curr-overview-heading">My curriculum design and delivery experience</h2>
+          <ul>
+            <li>
+              <a href="#curriculum-funding"><strong>Needs analysis and objectives</strong></a> —
+              I identified gaps in curriculum representation and secured funding
+              for a student-led learning project.
+            </li>
+            <li>
+              <a href="#design"><strong>Curriculum design and learning outcomes</strong></a> —
+              I led and designed two BA modules, structured an
+              <a href="#term-curriculum">11-week curriculum</a> and aligned learning
+              activities with intended outcomes.
+            </li>
+            <li>
+              <a href="#technical"><strong>Learning resources and experiences</strong></a> —
+              I developed multimedia lectures, technical demonstrations and practical
+              activities, including <a href="#lecture-example">guided research enquiry</a>.
+            </li>
+            <li>
+              <a href="#learner-support"><strong>Delivery and learner support</strong></a> —
+              I taught BA and MA students, coordinated specialist lecturers,
+              supervised research and supported a cohort of approximately 40 as year tutor.
+            </li>
+            <li>
+              <a href="#alignment"><strong>Assessment and feedback</strong></a> —
+              I supported formative research presentations, assessed written and
+              practical work and provided developmental feedback against approved briefs.
+            </li>
+            <li>
+              <a href="#funding-design"><strong>Evaluation and curriculum enhancement</strong></a> —
+              I planned evaluation and facilitated student-led enquiry, with documented
+              creative outputs and wider academic dissemination in the
+              <a href="#curriculum-funding">Still Waiting project</a>.
+            </li>
+          </ul>
+        </div>
         <div class="stats four">
           <div class="stat">
             <strong>6 years</strong><span>University teaching</span>
@@ -303,244 +372,366 @@
           </p>
         </article>
       </section>
-      <section id="design">
-        <p class="kicker">01 / Curriculum design and delivery</p>
-        <h2>From learning outcomes to learning experiences</h2>
-        <div class="grid compact-cards">
-          <article class="card">
-            <h3>Curriculum development</h3>
-            <figure
-              class="evidence-image"
-              style="margin: 8px 0 14px; width: 100%"
-            >
-              <img
-                src="../../../assets/images/projects/swdg330-300x300.jpg"
-                alt="Curriculum development project image"
-                loading="lazy"
-                decoding="async"
-                style="
-                  display: block;
-                  width: 100%;
-                  max-width: 300px;
-                  height: auto;
-                  border: 1px solid #cdd8e9;
-                  border-radius: 6px;
-                "
-              />
-            </figure>
-            <p>
-              I led, designed and taught Communication and Perception and Sound
-              Synthesis, coordinated specialist visiting lecturers and developed
-              practical learning activities for varied levels of experience.
-            </p>
-          </article>
-          <article class="card">
-            <h3>Learning resources and support</h3>
-            <p>
-              I created HTML-based lectures combining preparatory reading,
-              listening and class discussion, supported by Moodle course notes.
-              I assessed BA and MA work, supervised students and provided
-              developmental feedback.
-            </p>
-          </article>
-        </div>
-        <article
-          class="card"
-          id="curriculum-funding"
-          aria-labelledby="funding-heading"
-          style="margin-top: 20px; border-top: 3px solid #214f9a"
+
+     <!-- Curriculum design and delivery -->
+<section id="design">
+  <p class="kicker">01 / Curriculum design and delivery</p>
+  <h2>From learning objectives to learning experiences</h2>
+
+  <p class="lead">
+    My approach to curriculum design connects subject knowledge,
+    critical enquiry and practical application. I develop learning
+    experiences around what students need to understand, what they
+    need to be able to do and how they can demonstrate their learning.
+  </p>
+
+  <div class="grid compact-cards">
+
+    <article class="card">
+      <h3>Communication and Perception</h3>
+
+      <p><strong>Objective</strong></p>
+      <p>Develop critical and contextual understanding of sound arts practice.</p>
+
+      <p><strong>Learning outcomes</strong></p>
+      <p>
+        Develop research skills, evaluate source materials,
+        construct arguments and communicate ideas.
+      </p>
+
+      <p><strong>Learning experiences</strong></p>
+      <p>
+        I developed HTML-based lectures, preparatory reading and
+        listening activities, guided discussion and Moodle resources
+        to support independent research and critical reflection.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Sound Synthesis</h3>
+
+      <p><strong>Objective</strong></p>
+      <p>Connect theoretical knowledge of sound with creative and technical practice.</p>
+
+      <p><strong>Learning outcomes</strong></p>
+      <p>
+        Understand sound synthesis principles and apply technical
+        knowledge within creative work.
+      </p>
+
+      <p><strong>Learning experiences</strong></p>
+      <p>
+        I designed practical demonstrations, guided experimentation
+        and technical learning activities, accommodating different
+        levels of prior knowledge and experience.
+      </p>
+    </article>
+
+  </div>
+
+  <p style="margin: 16px 0 24px;">
+    Across my teaching, I coordinated specialist visiting lecturers,
+    assessed BA and MA work, supervised individual research and
+    provided developmental feedback to support student progression.
+  </p>
+
+  <!-- Funded curriculum innovation -->
+  <article
+    class="card"
+    id="curriculum-funding"
+    aria-labelledby="funding-heading"
+    style="margin-top: 24px; border-top: 3px solid #214f9a;"
+  >
+
+    <p class="kicker">Case study / Funded curriculum innovation · 2016</p>
+
+    <h3 id="funding-heading">
+      Radio SGFAction / Still Waiting Discussion Group
+    </h3>
+
+    <p class="meta">
+      UAL Curriculum Development Fund · Teaching and Learning Exchange ·
+      BA Sound Arts &amp; Design
+    </p>
+
+    <!-- Learning need and project objective -->
+    <div style="
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 20px;
+      width: 100%;
+      margin: 12px 0 20px;
+    ">
+
+      <div style="flex: 1 1 320px;">
+        <h3>01 / Identifying the learning need</h3>
+        <p>
+          Drawing on student feedback, existing research and registration
+          data, I identified gaps in curriculum representation and
+          experiences of exclusion.
+        </p>
+
+        <h3>02 / Defining the objective</h3>
+        <p>
+          I developed a successful funding proposal to broaden curriculum
+          representation through student-led research, critical discussion
+          and creative practice, bringing my Her Noise and SGFA research
+          into undergraduate learning.
+        </p>
+
+        <a
+          class="evidence-link"
+          href="https://openpractice.org/content/curriculum-development-fund-award-winners-announced/index.html"
+          target="_blank"
+          rel="noopener noreferrer"
         >
-          <p class="kicker">Funded curriculum innovation · 2016</p>
-          <h3 id="funding-heading">
-            Radio SGFAction / Still Waiting Discussion Group
-          </h3>
-          <p class="meta">
-            UAL Curriculum Development Fund · Teaching and Learning Exchange ·
-            BA Sound Arts &amp; Design
-          </p>
-          <p>
-            I identified a gap in curriculum representation, wrote a successful
-            funding proposal and facilitated student-led enquiry into more
-            inclusive learning resources. My proposal brought existing Her Noise
-            and SGFA research into undergraduate learning through collaborative
-            workshops, reading, listening and podcast production.
-          </p>
-          <div class="curr-grid" style="width: 100%; margin: 4px 0 12px">
-            <div class="stat" style="border-top: 2px solid #214f9a">
-              <strong>£4,885.76</strong><span>Proposed project budget</span>
-            </div>
-            <div class="stat" style="border-top: 2px solid #214f9a">
-              <strong>14</strong
-              ><span
-                >Projects funded by UAL in 2016, including Radio SGFAction</span
-              >
-            </div>
-            <div class="stat" style="border-top: 2px solid #214f9a">
-              <strong>3</strong><span>Published student podcasts</span>
-            </div>
-          </div>
-          <div class="grid compact-cards" style="width: 100%">
-            <div>
-              <h3>Designing the intervention</h3>
-              <p>
-                The proposal combined a review of existing curriculum content
-                with learner needs, inclusive resource formats, peer-led
-                discussion and authentic creative outputs. It set explicit
-                evaluation criteria linked to the proposed learning objectives.
-              </p>
-              <a
-                class="evidence-link"
-                href="https://openpractice.org/content/curriculum-development-fund-award-winners-announced/index.html"
-                target="_blank"
-                rel="noopener noreferrer"
-                >UAL funding announcement · 18 February 2016 ↗</a
-              >
-            </div>
-            <div>
-              <h3>Documented outputs</h3>
-              <p>
-                Still Waiting students developed the S-A-D Boyz visual critique
-                of reading lists, produced three podcasts and presented a
-                performance calling for curriculum change at SGFA 2016. I
-                facilitated their work; the creative outputs belong to the
-                students.
-              </p>
-              <a
-                class="evidence-link"
-                href="https://hernoise.org/events-responses/swdg/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Explore student outputs and reflection ↗</a
-              >
-            </div>
-          </div>
-          <div
-            class="note"
-            style="margin: 16px 0 10px; width: 100%; box-sizing: border-box"
-          >
-            <p class="kicker">Wider academic reach</p>
-            <h3>
-              From a funded learning project to published educational research
-            </h3>
-            <p>
-              The students’ reading-list critique is referenced in the 2018
-              <cite>Changing Mindsets</cite> mid-project report. In 2020, Jess
-              Crilly, Lucy Panesar and Zey Suka-Bill discussed Still Waiting and
-              S-A-D Boyz in their peer-reviewed article on curriculum
-              co-creation.
-            </p>
-            <p>
-              <a
-                href="https://ualcreativemindsets.myblog.arts.ac.uk/files/2018/08/Changing-Mindsets-Mid-project-report-1.pdf#page=52"
-                target="_blank"
-                rel="noopener noreferrer"
-                >2018 report · printed p. 51 ↗</a
-              ><br /><a
-                href="https://files.eric.ed.gov/fulltext/EJ1254505.pdf#page=7"
-                target="_blank"
-                rel="noopener noreferrer"
-                >2020 journal article ·
-                <cite
-                  >Co-constructing a Liberated / Decolonised Arts
-                  Curriculum</cite
-                >
-                ↗</a
-              >
-            </p>
-            <p class="small">
-              Evidence of wider dissemination and scholarly recognition, not
-              proof of institution-wide curriculum change or measured attainment
-              gains.
-            </p>
-          </div>
-          <details
-            class="evidence-details curr-extra"
-            id="funding-design"
-            style="width: 100%; box-sizing: border-box"
-          >
-            <summary>
-              Original proposal: needs analysis, planned learning outcomes,
-              evaluation and budget
-            </summary>
-            <div class="details-content">
-              <h3>Needs analysis and design</h3>
-              <p>
-                The January 2016 proposal identified underrepresentation in
-                reading lists and students’ experiences of exclusion, informed
-                by registration data, existing research and learner feedback. It
-                proposed fortnightly workshops across three terms, linked to
-                specialist visiting-practitioner lectures, with print and
-                electronic resources, shared listening, collaborative reading
-                and peer learning.
-              </p>
-              <h3>Planned outcome-to-evidence alignment</h3>
-              <div class="curr-grid">
-                <div class="card">
-                  <p class="kicker">Critical engagement</p>
-                  <p>Explore diverse sound arts practices.</p>
-                  <p class="small">
-                    <strong>Proposed evidence:</strong> regular podcast outputs.
-                  </p>
-                </div>
-                <div class="card">
-                  <p class="kicker">Information literacy</p>
-                  <p>Locate and evaluate written and audiovisual sources.</p>
-                  <p class="small">
-                    <strong>Proposed evidence:</strong> new course reading
-                    lists.
-                  </p>
-                </div>
-                <div class="card">
-                  <p class="kicker">Communication</p>
-                  <p>Present research and arguments in an academic form.</p>
-                  <p class="small">
-                    <strong>Proposed evidence:</strong> conference
-                    presentations.
-                  </p>
-                </div>
-              </div>
-              <h3>Resource and delivery planning</h3>
-              <p>
-                The itemised proposal allocated £2,885.76 for 54 hours of
-                teaching across three terms, £900 for visiting lecturers, £300
-                for administration, £600 for dissemination and impact
-                evaluation, and £200 for student web editing.
-              </p>
-              <p class="small">
-                Source: original Radio SGFAction Curriculum Development Fund
-                proposal, 8 January 2016, pp. 2–7. £4,885.76 is the requested
-                budget, not independently verified final expenditure or award
-                payment. The public award announcement confirms funding; the
-                Still Waiting page documents the related student-led work. The
-                exact administrative relationship between the proposal title and
-                the later group name is not established by those public records.
-                Proposed reading-list updates, radio broadcasts, peer-review
-                duties and other planned dissemination routes are not asserted
-                as completed.
-              </p>
-            </div>
-          </details>
-          <p style="margin: 14px 0 0">
-            <span class="tag">Needs analysis</span
-            ><span class="tag">Curriculum development</span
-            ><span class="tag">Learner co-creation</span
-            ><span class="tag">Evaluation planning</span
-            ><span class="tag">Resource planning</span>
-          </p>
-          <p class="small" style="margin-bottom: 0">
-            <a href="../inclusive-learning/index.html"
-              >Related evidence: inclusive learning →</a
-            >
-            ·
-            <a
-              href="https://hernoise.org/events-responses/sgfa-2016/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >SGFA 2016 programme ↗</a
-            >
-          </p>
-        </article>
-      </section>
+          UAL funding announcement · February 2016 ↗
+        </a>
+      </div>
+
+      <figure
+        class="evidence-image"
+        style="flex: 0 1 220px; margin: 0;"
+      >
+        <img
+          src="../../../assets/images/projects/swdg330-300x300.jpg"
+          alt="Still Waiting Discussion Group project"
+          loading="lazy"
+          decoding="async"
+          style="
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 1px solid #cdd8e9;
+            border-radius: 6px;
+          "
+        />
+        <figcaption class="small">
+          Still Waiting Discussion Group, 2016
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <!-- Constructive alignment -->
+    <h3>03 / Designing outcomes and learning experiences</h3>
+
+    <p>
+      I structured the proposal around collaborative workshops,
+      independent enquiry and authentic creative outputs, aligning
+      intended learning outcomes with activities and evaluation.
+    </p>
+
+    <div
+      class="table-wrap"
+      role="region"
+      aria-label="Planned learning outcomes and activities"
+      tabindex="0"
+      style="margin: 12px 0 24px;"
+    >
+      <table class="matrix">
+        <thead>
+          <tr>
+            <th scope="col">Intended learning outcome</th>
+            <th scope="col">Learning experience</th>
+            <th scope="col">Proposed evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Critically engage with diverse sound arts practices</td>
+            <td>Collaborative listening, discussion and workshops</td>
+            <td>Student-produced podcasts</td>
+          </tr>
+          <tr>
+            <td>Locate and evaluate diverse research sources</td>
+            <td>Independent research and collaborative reading</td>
+            <td>New curriculum reading lists</td>
+          </tr>
+          <tr>
+            <td>Communicate research and develop critical arguments</td>
+            <td>Peer learning, creative practice and presentation</td>
+            <td>Conference presentations</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Implementation and documented outputs -->
+    <h3>04 / Facilitating learning and documenting outcomes</h3>
+
+    <p>
+      I facilitated student-led enquiry through the Still Waiting
+      Discussion Group, supporting students to develop their own
+      critical perspectives and creative responses.
+    </p>
+
+    <div class="curr-grid" style="margin: 12px 0 16px;">
+
+      <div class="card">
+        <p class="kicker">Critical enquiry</p>
+        <h3>S-A-D Boyz</h3>
+        <p>
+          A student-produced visual critique of curriculum
+          reading lists and representation.
+        </p>
+      </div>
+
+      <div class="card">
+        <p class="kicker">Creative production</p>
+        <h3>Three published podcasts</h3>
+        <p>
+          Student-led research communicated through collaborative
+          audio production.
+        </p>
+      </div>
+
+      <div class="card">
+        <p class="kicker">Authentic learning</p>
+        <h3>Public performance</h3>
+        <p>
+          Students presented a creative intervention calling for
+          curriculum change at SGFA 2016.
+        </p>
+      </div>
+
+    </div>
+
+    <p>
+      These student-authored outputs demonstrate how collaborative
+      enquiry can connect critical understanding, creative practice
+      and communication within an authentic learning context.
+    </p>
+
+    <p>
+      <a
+        class="evidence-link"
+        href="https://hernoise.org/events-responses/swdg/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Explore student outputs and reflections ↗
+      </a>
+      ·
+      <a
+        href="https://hernoise.org/events-responses/sgfa-2016/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        SGFA 2016 programme ↗
+      </a>
+    </p>
+
+    <!-- Wider academic dissemination -->
+    <div class="note" style="margin: 20px 0;">
+      <h3>05 / Wider educational relevance</h3>
+
+      <p>
+        The student work I facilitated subsequently informed wider
+        academic discussions about inclusive curriculum design and
+        student co-creation, appearing in a 2018 research report
+        and a peer-reviewed journal article in 2020.
+      </p>
+
+      <p>
+        <a
+          href="https://ualcreativemindsets.myblog.arts.ac.uk/files/2018/08/Changing-Mindsets-Mid-project-report-1.pdf#page=52"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Changing Mindsets report (2018) ↗
+        </a>
+      </p>
+
+      <p>
+        <a
+          href="https://files.eric.ed.gov/fulltext/EJ1254505.pdf#page=7"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Co-constructing a Liberated / Decolonised Arts Curriculum (2020) ↗
+        </a>
+      </p>
+    </div>
+
+    <!-- Supporting project management evidence -->
+    <details class="evidence-details curr-extra" id="funding-design">
+      <summary>Supporting evidence: resource and delivery planning</summary>
+
+      <div class="details-content">
+        <p>
+          I developed an itemised funding proposal covering teaching,
+          specialist contributions, administration, dissemination
+          and evaluation across three academic terms.
+        </p>
+
+        <div class="table-wrap">
+          <table class="matrix">
+            <thead>
+              <tr>
+                <th scope="col">Resource</th>
+                <th scope="col">Proposed budget</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>54 hours of teaching</td>
+                <td>£2,885.76</td>
+              </tr>
+              <tr>
+                <td>Visiting lecturers</td>
+                <td>£900.00</td>
+              </tr>
+              <tr>
+                <td>Administration</td>
+                <td>£300.00</td>
+              </tr>
+              <tr>
+                <td>Dissemination and evaluation</td>
+                <td>£600.00</td>
+              </tr>
+              <tr>
+                <td>Student web editing</td>
+                <td>£200.00</td>
+              </tr>
+              <tr>
+                <th scope="row">Total proposed budget</th>
+                <td><strong>£4,885.76</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="small">
+          Source: Radio SGFAction Curriculum Development Fund proposal,
+          8 January 2016, pp. 2–7. Figures represent proposed
+          expenditure rather than confirmed final costs.
+        </p>
+      </div>
+    </details>
+
+    <div class="tags" style="margin-top: 20px;">
+      <span class="tag">Needs analysis</span>
+      <span class="tag">Constructive alignment</span>
+      <span class="tag">Curriculum development</span>
+      <span class="tag">Experiential learning</span>
+      <span class="tag">Learner co-creation</span>
+      <span class="tag">Resource planning</span>
+    </div>
+
+    <p class="small" style="margin-bottom: 0;">
+      <a href="../inclusive-learning/index.html">
+        Related evidence: inclusive learning →
+      </a>
+    </p>
+
+  </article>
+</section>
+
+
+
+      <!-- The following section describes technical learning and original teaching evidence. -->
       <section id="technical">
         <p class="kicker">Technical learning / Original teaching evidence</p>
         <h2>Principles of Sound Synthesis</h2>
@@ -613,6 +804,7 @@
           ><span class="tag">Visual learning resources</span
           ><span class="tag">Practical application</span>
         </p>
+
         <details class="evidence-details curr-extra" id="synthesis-more">
           <summary>Explore more original synthesis illustrations</summary>
           <div class="details-content">
@@ -653,6 +845,7 @@
                 Slide 19 · contents of the partial abstraction.
               </figcaption>
             </figure>
+
             <p class="small">
               Source: <cite>Principles of Sound Synthesis</cite> (synth101.odp),
               slides 4–19. The deck discusses additive, subtractive, FM and
@@ -664,6 +857,8 @@
           </div>
         </details>
       </section>
+
+      <!-- Assessment alignment -->
       <section id="alignment">
         <p class="kicker">02 / Constructive alignment</p>
         <h2>Designing towards assessment</h2>
@@ -698,12 +893,26 @@
             Tool.
           </li>
         </ol>
-        <p class="small">
-          The 2014–15 Term 2 curriculum integrates readings, listening,
-          discussion and an essay-writing surgery. A separate January 2016 HTML
-          lecture and approved assessment brief illustrate the same approach in
-          practice.
-        </p>
+<p class="small">
+  The 2014–15 Term 2 curriculum integrates readings, listening,
+  discussion and an essay-writing surgery. My January 2016
+  lecture, <em>Art and the Archive</em>, demonstrates this approach
+  through theoretical readings, audiovisual resources, comparative
+  analysis of the Her Noise and Devotional archives, and guided
+  questions designed to develop independent critical thinking.
+</p>
+
+<a
+  class="evidence-link"
+  href="03-SoundCulture-Archive-03.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  View original lecture resource — Art and the Archive (PDF) ↗
+</a>
+
+
+<!-- Assessment design principles -->
         <div class="grid compact-cards">
           <article class="card">
             <h3>Authentic assessment</h3>
@@ -733,54 +942,13 @@
           ><span class="tag">Assessment alignment</span
           ><span class="tag">SME collaboration</span>
         </p>
-        <div class="curr-quiz" id="formative-example">
-          <p class="kicker">Try a formative learning activity</p>
-          <h3>Developing a research question</h3>
-          <p class="small">
-            New portfolio activity (2026), based on the original Sound Cultures
-            teaching approach; not an original 2016 interactive assessment.
-          </p>
-          <form id="research-quiz">
-            <fieldset>
-              <legend>
-                Which question provides the strongest starting point for a
-                focused research project?
-              </legend>
-              <label
-                ><input type="radio" name="question" value="a" required />
-                <span>What is sound art?</span></label
-              >
-              <label
-                ><input type="radio" name="question" value="b" />
-                <span
-                  >How does Christina Kubisch’s
-                  <em>Electrical Walks</em> challenge conventional listening
-                  practices?</span
-                ></label
-              >
-              <label
-                ><input type="radio" name="question" value="c" />
-                <span>Is experimental music interesting?</span></label
-              >
-            </fieldset>
-            <button type="submit">Check answer</button
-            ><button type="reset">Try again</button>
-            <p
-              id="research-feedback"
-              role="status"
-              aria-live="polite"
-              aria-atomic="true"
-            ></p>
-          </form>
-          <noscript
-            ><p>
-              Feedback: the Electrical Walks question identifies a specific work
-              and analytical focus. The first is too broad; the third invites a
-              subjective judgement rather than research.
-            </p></noscript
-          >
-        </div>
+
+
+       
+
       </section>
+
+      <!-- Evidence and assessment examples -->
       <section id="evidence">
         <p class="kicker">03 / Selected learning resources</p>
         <h2>Explore the work</h2>
@@ -857,6 +1025,8 @@
             >
           </article>
           <article class="card">
+
+            <!-- Professional enquiry and applied research -->
             <p class="kicker">Professional enquiry · 50%</p>
             <h3>2,000-word industry project</h3>
             <blockquote class="curr-quote">
@@ -897,6 +1067,9 @@
         </p>
       </section>
       <section id="details" class="detail-section">
+
+
+        <!-- Further detail and supporting evidence -->
         <p class="kicker">Supporting evidence</p>
         <h2>Further detail</h2>
         <p class="small">
@@ -1073,12 +1246,7 @@
                 independent enquiry and written assessment.
               </p>
             </div>
-            <p class="small">
-              Source: original 2014–15 Term 2 teaching outline (TXT.rtf),
-              summarised here. The separately dated January 2016 lecture and
-              March 2016 assessment brief are supporting examples from a later
-              delivery; they are not presented as records of the same cohort.
-            </p>
+        
           </div>
         </details>
         <details id="lecture-example" class="evidence-details">
@@ -1118,11 +1286,7 @@
                 challenges established assumptions. Students discuss their own
                 possible research questions before developing their essay.
               </p>
-              <p class="small">
-                Paraphrased from the original HTML lecture
-                (BA2_SC_2015_01.html). Course notes were made available via
-                Moodle after lectures.
-              </p>
+       
             </div>
             <p class="small">
               A second HTML lecture, dated 24 March 2015, explores political
@@ -1220,7 +1384,7 @@
             </p>
           </div>
         </details>
-        <details class="evidence-details">
+        <details class="evidence-details" id="learner-support">
           <summary>
             Teaching scope, learner support and professional recognition
           </summary>
@@ -1355,25 +1519,6 @@
           if (t && t.tagName === "DETAILS") t.open = true;
         }),
       );
-      const quiz = document.getElementById("research-quiz");
-      const feedback = document.getElementById("research-feedback");
-      const explanations = {
-        a: "Not quite. This is too broad for a focused research project. Identify a specific work, context or problem.",
-        b: "Well chosen. This identifies a specific work, a clear analytical focus and a manageable area of enquiry.",
-        c: "Not quite. This invites a subjective judgement rather than a sustained critical investigation.",
-      };
-      quiz.addEventListener("submit", (event) => {
-        event.preventDefault();
-        const choice = new FormData(quiz).get("question");
-        feedback.textContent =
-          explanations[choice] || "Choose a question first.";
-      });
-      quiz.addEventListener("reset", () => {
-        feedback.textContent = "";
-      });
-      quiz.addEventListener("change", () => {
-        feedback.textContent = "";
-      });
     </script>
   </body>
 </html>
