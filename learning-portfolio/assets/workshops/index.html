@@ -371,6 +371,15 @@
 #approach{margin:12px 0 22px}#methodologies .methodology-note p:last-child{margin-bottom:0}
 #knowledge-exchange>.note{margin:18px 0 10px}
 @media(max-width:520px){.delivery-strip{grid-template-columns:1fr}}
+  
+    /* Keep resource evidence with its teaching context. */
+    .inline-resource-grid { display:grid; grid-template-columns:minmax(0, 0.85fr) minmax(0, 1.15fr); gap:20px; align-items:start; width:100%; }
+    .inline-resource-grid .visual-evidence { margin:0; }
+    .inline-resource-copy p:first-child { margin-top:0; }
+    .technical-resource { display:block; margin:18px 0; }
+    #berlin-materials { margin:18px 0 0; padding:18px 0 0; border-top:2px solid #cdd8e9; border-bottom:0; }
+    #berlin-materials h4 { margin:0 0 12px; font-size:1.15rem; }
+    @media(max-width:680px) { .inline-resource-grid { grid-template-columns:1fr; gap:12px; } }
   </style>
  </head>
  <body>
@@ -744,77 +753,48 @@
       </a>
      </div>
     </article>
-    <div class="grid portfolio-two resource-pair">
-     <article class="card" id="berlin-materials">
-      <p class="kicker">
-       Instructor-led learning materials
-      </p>
-      <h3>
-       Participant pack and guided enquiry
-      </h3>
-      <figure class="visual-evidence">
-       <a href="here-now-then-there-info-pack.pdf#page=9" rel="noopener noreferrer" target="_blank">
-        <img alt="Guided critical enquiry questions for analysing maps and clocks" decoding="async" loading="lazy" src="timewalk-question-sheet.webp" style="max-height: 240px; object-fit: contain;"/>
-       </a>
-       <figcaption>
-        Guided enquiry resource selected from Rasheedah Phillips /
-          Black Quantum Futurism, Time Zone Protocols (2022), p. 18.
-       </figcaption>
-      </figure>
-      <p>
-       I co-developed a ten-page pack for the Berlin workshop: preparation instructions, session sequencing, contextual multimedia notes, a guided enquiry resource and suggested readings.
-      </p>
-      <p>
-       <strong>
-        Design purpose:
-       </strong>
-       scaffold observation and reflection, and give participants flexible ways to prepare and engage.
-      </p>
-      <div class="source-links">
-       <a href="here-now-then-there-info-pack.pdf" rel="noopener noreferrer" target="_blank">
-        Original participant pack (PDF) ↗
-       </a>
-       <a href="#berlin-design">
-        See the workshop in practice →
-       </a>
-      </div>
-     </article>
-     <article class="card" id="granular-synthesis">
-      <p class="kicker">
-       Technical learning materials
-      </p>
-      <h3>
-       Granular synthesis: theory into practice
-      </h3>
+    <article class="card inline-resource technical-resource" id="granular-synthesis">
+   <p class="kicker">
+  Multimedia learning resource development
+</p>
+<h3>
+  Translating complex technical concepts into practical learning
+</h3>
+<p class="meta">
+  Granular synthesis · University of the Arts London
+</p>
+     <div class="inline-resource-grid">
       <figure class="visual-evidence">
        <a href="tute6-gran-synth.pdf#page=20" rel="noopener noreferrer" target="_blank">
         <img alt="SoundGrain software demonstrating graphical trajectories
-        and granular synthesis parameter controls" decoding="async" loading="lazy" src="granular-synthesis-soundgrain.webp" style="max-height: 240px; object-fit: contain;"/>
+            and granular synthesis parameter controls" decoding="async" loading="lazy" src="granular-synthesis-soundgrain.webp" style="max-height: 240px; object-fit: contain;"/>
        </a>
        <figcaption>
         Original teaching resource: SoundGrain software demonstration
-      supporting practical application of synthesis theory.
+          supporting practical application of synthesis theory.
        </figcaption>
       </figure>
-      <p>
-       My 28-slide UAL tutorial progresses from a familiar rice-grain analogy to technical concepts, professional audio and video examples, and step-by-step SoundGrain instructions.
-      </p>
-      <p>
-       <strong>
-        Design purpose:
-       </strong>
-       scaffold procedural knowledge before independent software experimentation, supported by further resources and references.
-      </p>
-      <div class="source-links">
-       <a href="tute6-gran-synth.pdf" rel="noopener noreferrer" target="_blank">
-        Original 28-slide tutorial (PDF) ↗
-       </a>
-       <a href="../curriculum/index.html#technical">
-        Further technical learning resources →
-       </a>
+      <div class="inline-resource-copy">
+       <p>
+        My 28-slide UAL tutorial progresses from a familiar rice-grain analogy to technical concepts, professional audio and video examples, and step-by-step SoundGrain instructions.
+       </p>
+       <p>
+        <strong>
+         Design purpose:
+        </strong>
+        scaffold procedural knowledge before independent software experimentation, supported by further resources and references.
+       </p>
+       <div class="source-links">
+        <a href="tute6-gran-synth.pdf" rel="noopener noreferrer" target="_blank">
+         Original 28-slide tutorial (PDF) ↗
+        </a>
+        <a href="../curriculum/index.html#technical">
+         Further technical learning resources →
+        </a>
+       </div>
       </div>
-     </article>
-    </div>
+     </div>
+    </article>
     <p class="compact-crossref">
      <strong>
       Self-paced e-learning and trainer materials:
@@ -969,14 +949,41 @@
      <p class="small">
       I built in choices of artefact format, optional reading, extra breaks and flexible participation in the Timewalk, putting UDL and reflective learning into practice.
      </p>
-     <div class="source-links">
-      <a href="here-now-then-there-info-pack.pdf" rel="noopener noreferrer" target="_blank">
-       View our original workshop information pack (10-page PDF) ↗
-      </a>
-      <a href="#berlin-materials">
-       Explore the learning materials ↓
-      </a>
-     </div>
+     <section aria-labelledby="berlin-materials-heading" class="inline-resource workshop-resource" id="berlin-materials">
+      <p class="kicker">
+       Instructor-led learning materials
+      </p>
+      <h4 id="berlin-materials-heading">
+       Participant pack and guided enquiry
+      </h4>
+      <div class="inline-resource-grid">
+       <figure class="visual-evidence">
+        <a href="here-now-then-there-info-pack.pdf#page=9" rel="noopener noreferrer" target="_blank">
+         <img alt="Guided critical enquiry questions for analysing maps and clocks" decoding="async" loading="lazy" src="timewalk-question-sheet.webp" style="max-height: 240px; object-fit: contain;"/>
+        </a>
+        <figcaption>
+         Guided enquiry resource selected from Rasheedah Phillips /
+               Black Quantum Futurism, Time Zone Protocols (2022), p. 18.
+        </figcaption>
+       </figure>
+       <div class="inline-resource-copy">
+        <p>
+         I co-developed a ten-page pack for the Berlin workshop: preparation instructions, session sequencing, contextual multimedia notes, a guided enquiry resource and suggested readings.
+        </p>
+        <p>
+         <strong>
+          Design purpose:
+         </strong>
+         scaffold observation and reflection, and give participants flexible ways to prepare and engage.
+        </p>
+        <div class="source-links">
+         <a href="here-now-then-there-info-pack.pdf" rel="noopener noreferrer" target="_blank">
+          Original participant pack (PDF) ↗
+         </a>
+        </div>
+       </div>
+      </div>
+     </section>
      <details class="detail">
       <summary>
        More photos from the Timewalk
@@ -1130,7 +1137,7 @@
        </figcaption>
       </figure>
       <p>
-       I co-founded SGFA and co-developed four international programmes, coordinating specialist contributors, peer review and programme content. I also co-curated the 2012 Her Noise programme with CRiSAP, Electra and Tate Modern.
+       I co-founded SGFA and co-developed four international programmes, coordinating specialist contributors, peer review and programme content. I also co-curated the 2012 <a href="https://hernoise.org/her-noise-feminisms-the-sonic/#symposium">Her Noise Symposium</a> with CRiSAP, Electra and Tate Modern.
       </p>
       <div class="source-links">
        <a href="../hernoise/index.html#programmes">
@@ -1171,7 +1178,7 @@
       Continuous improvement
      </h3>
      <p>
-      I rebuilt hernoise.org in 2023, improving information architecture and accessibility and using analytics to inform ongoing development. For EqualPay4All, I gathered pilot feedback and reviewed multilingual content and platform issues with partners. These are complementary examples of resource improvement, not measured learning gains.
+      I rebuilt hernoise.org in 2023, improving information architecture and accessibility and using analytics to inform ongoing development. For EqualPay4All, I gathered pilot feedback and reviewed multilingual content and platform issues with partners. These are complementary examples of resource improvement.
      </p>
      <div class="source-links">
       <a href="https://hernoise.org/accessibility-statement/" rel="noopener noreferrer" target="_blank">

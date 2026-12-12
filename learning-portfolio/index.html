@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="noindex, nofollow, noarchive" name="robots"/>
 <meta content="no-referrer" name="referrer"/>
-<title>Lee Ingleton | Learning Design Portfolio</title>
+<title>Lee Ingleton | Learning Design and Product Development Portfolio</title>
 <style>
       :root {
         --ink: #172a38;
@@ -429,7 +429,11 @@
       @media print { .hero-actions { display: none; } .evidence-image { break-inside: avoid; } }
       .hernoise-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; }
       .hernoise-stats .stat { background: var(--soft); }
-    </style>
+    
+/* Homepage hierarchy and accessible evidence map */
+.principal-third{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:24px;align-items:start}.principal-copy,.principal-media{min-width:0}.principal-media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}.principal-media .evidence-image{margin:0}.principal-media .evidence-image img{aspect-ratio:4/3;object-fit:contain}.principal-copy .related-links{margin:14px 0 0}.principal-copy .case-link{margin-top:0}.lifecycle{list-style:none;padding:0;counter-reset:lifecycle}.lifecycle li{counter-increment:lifecycle;background:white;border-top:3px solid var(--accent);padding:13px;font-size:.88rem;min-width:0;display:flex;flex-direction:column;gap:7px}.lifecycle li::before{content:counter(lifecycle,decimal-leading-zero);color:var(--muted);font-size:.77rem;font-weight:650}.lifecycle li a{margin-top:auto;font-size:.83rem;overflow-wrap:anywhere}.iteration{border-left:3px solid var(--accent);padding:12px 16px;margin:16px 0;background:white}.iteration h3{margin-bottom:6px}.iteration p{margin-bottom:6px}.competency-grid .card .last{margin-bottom:14px}.competency-grid .card .case-link{margin-top:auto}.evidence-matrix{min-width:660px}.evidence-matrix caption{caption-side:bottom;padding:8px 0;color:var(--muted);text-align:left;font-size:.8rem}.evidence-matrix th[scope=row]{background:white;font-weight:600;min-width:220px}.evidence-matrix th[scope=col]:not(:first-child),.evidence-matrix td{text-align:center}.evidence-matrix td{padding:7px}.level-mark{display:inline-flex;align-items:center;justify-content:center;min-width:25px;height:25px;border-radius:4px;font-size:.78rem;font-weight:700}.level-2 .level-mark,.level-mark.level-2{background:var(--accent);color:white}.level-1 .level-mark,.level-mark.level-1{background:#dce7f8;color:#172a43}.level-0 .level-mark,.level-mark.level-0{background:#f2f4f8;color:#43566b}.matrix-legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.83rem}.matrix-legend .level-mark:not(:first-child){margin-left:7px}.portfolio-table-wrap:focus-visible{outline:3px solid #b66b20;outline-offset:3px}#requirements .portfolio-expand{margin:12px 0}#requirements .route-links{margin-top:4px}#articulate .portfolio-ai{margin-top:18px}.case-preview img{max-height:230px}.principal-media .case-preview img{max-height:220px}
+@media(max-width:850px){.principal-third{grid-template-columns:1fr}.principal-media .case-preview img{max-height:210px}.lifecycle{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:680px){.competency-grid,.lifecycle{grid-template-columns:1fr}.principal-media{grid-template-columns:repeat(2,minmax(0,1fr))}.principal-third{gap:16px}}@media(max-width:420px){.principal-media{grid-template-columns:1fr}}@media print{.principal-third{display:block}.principal-media{margin-top:12px}.level-mark{border:1px solid var(--line)}}
+</style>
 <link href="assets/interview.css" rel="stylesheet"/></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -439,26 +443,23 @@
 </div>
 <a href="https://leewayprojects.github.io/">Leeway Projects ↗</a>
 </header>
-<nav aria-label="Portfolio navigation"><a href="#profile">Overview</a><a href="#featured-heading">Learning design</a><a href="#more-heading">Wider experience</a><a href="#production-delivery">QA &amp; delivery</a><a href="#articulate">Recent demonstrations</a><a href="#practice">Professional practice</a></nav>
+<nav aria-label="Portfolio navigation"><a href="#profile">Overview</a><a href="#featured-heading">Case studies</a><a href="#practice">ADDIE &amp; SAM</a><a href="#production-delivery">Quality &amp; delivery</a><a href="#articulate">Articulate &amp; AI</a><a href="#requirements">Evidence map</a></nav>
 <main id="main">
 <section class="hero" id="profile">
 <p class="kicker">
           Learning design portfolio / Selected professional work
         </p>
 <h1>Designing learning.<br/>Making knowledge accessible.</h1>
-<p class="lead">I develop structured, accessible learning products by combining instructional design, digital learning development, specialist collaboration and enterprise content quality assurance. My experience spans instructor-led and virtual learning, multilingual Moodle development, technical education and international project delivery.</p>
+<p class="lead">I design and develop accessible learning products, from identifying learner needs and structuring specialist knowledge to multimedia production, instructor-led and virtual training, evaluation and continuous improvement. I combine established instructional design practice with collaborative project delivery and enterprise content quality assurance.</p>
 <p class="credentials">
           PhD · Fellow of the Higher Education Academy · PM² Essentials
         </p>
-<div class="hero-actions">
-<a class="case-link" href="#featured-heading">Explore professional experience ↓</a>
-<a href="#articulate">Recent learning prototypes ↓</a>
-</div>
-<div class="stats"><div class="stat"><strong>6 years</strong><span>University teaching</span></div><div class="stat"><strong>5 languages</strong><span>Multilingual learning delivery</span></div><div class="stat"><strong>700+</strong><span>Enterprise pages supported / reviewed</span></div></div>
-<div class="portfolio-route"><p class="kicker">Interview walkthrough · 20 minutes</p><p class="route-intro">A short presentation route through established professional experience, followed by recent authoring-tool development. Original evidence is available for discussion.</p><div class="route-links"><a href="assets/eqpay4all/index.html"><b>01</b> Delivered learning product <small>4 min</small></a><a href="assets/curriculum/index.html"><b>02</b> Curriculum &amp; assessment <small>4 min</small></a><a href="#more-heading"><b>03</b> Wider learning experience <small>3 min</small></a><a href="assets/quality-assurance/index.html"><b>04</b> Enterprise QA <small>2 min</small></a><a href="assets/project-management/index.html"><b>05</b> Project delivery <small>2 min</small></a><a href="#articulate"><b>06</b> Recent learning prototypes <small>3 min</small></a></div><p class="small">Allow one minute each for introduction and conclusion. Supporting evidence is optional.</p></div></section>
+<div class="hero-actions"><a class="case-link" href="#featured-heading">Explore the three case studies ↓</a><a href="#requirements">Map to the Senior Learning Associate role ↓</a></div>
+<div class="stats"><div class="stat"><strong>6 years</strong><span>University teaching</span></div><div class="stat"><strong>5 languages</strong><span>Multilingual course content</span></div><div class="stat"><strong>700+</strong><span>Enterprise pages supported / reviewed</span></div></div>
+</section>
 <section aria-labelledby="featured-heading">
-<p class="kicker">Core experience / Learning design</p>
-<h2 id="featured-heading">Delivered learning products and curriculum</h2>
+<p class="kicker">Core experience / Three principal case studies</p>
+<h2 id="featured-heading">Learning design and product development</h2>
 <div class="grid">
 <article class="card featured" id="eqpay">
 <p class="kicker">01 / Digital learning development</p>
@@ -471,11 +472,7 @@
               Future Needs · Erasmus+ · 2024–2025<br/>Innovation Project
               Manager &amp; Digital Lead
             </p>
-<p>
-              Led the delivery of a multilingual Moodle learning environment,
-              from course architecture and learner documentation to partner
-              training, localisation and pilot evaluation.
-            </p>
+<p>I led the delivery of a multilingual Moodle learning product, transforming specialist inputs into structured courses, learner guidance and partner training. I coordinated localisation review, supported the learner pilot and gathered feedback.</p>
 <div class="metrics">
 <div><strong>129</strong>Registered accounts</div>
 <div><strong>4</strong>Modules</div>
@@ -490,18 +487,14 @@
 <p class="kicker">02 / Curriculum and assessment</p>
 <h3>University of the Arts London</h3>
 <figure class="evidence-image case-preview">
-<img alt="Rebuilt Sound Cultures teaching page with an activity on developing a research question." decoding="async" height="576" loading="lazy" src="assets/curriculum/sound-cultures-preview.webp" width="1200"/>
-<figcaption>Sound Cultures teaching resource</figcaption>
+<img alt="Original Sound Synthesis teaching diagram showing additive synthesis in Max/MSP." decoding="async" loading="lazy" src="assets/curriculum/images/synth-max-additive.png"/>
+<figcaption>Original Sound Synthesis teaching resource · theory into practice</figcaption>
 </figure>
 <p class="meta">
               London College of Communication · 2011–2017<br/>Visiting /
               Associate Lecturer
             </p>
-<p>
-              Designed and delivered undergraduate and postgraduate learning,
-              connecting learning outcomes, web-authored resources, formative
-              activities and authentic assessment.
-            </p>
+<p>I designed and delivered undergraduate and postgraduate curricula, aligning learning needs, objectives, technical teaching, independent study and formative and summative assessment.</p>
 <div class="metrics">
 <div><strong>2</strong>BA modules led</div>
 <div><strong>11 weeks</strong>Sample curriculum</div>
@@ -512,74 +505,38 @@
 </div>
 <a class="case-link" href="assets/curriculum/index.html">Explore UAL curriculum →</a>
 </article>
-</div>
-</section><section aria-labelledby="more-heading">
-<p class="kicker">Additional evidence / Wider experience</p>
-<h2 id="more-heading">Wider learning and knowledge exchange</h2>
-<div class="grid supporting-grid">
-<article class="card workshop-feature" id="workshops">
-<div>
-<p class="kicker">03 / Facilitated learning</p>
-<h3>Facilitated learning and international knowledge exchange</h3>
-<p>
-                Experiential workshop at SAVVY Contemporary (2022), virtual
-                facilitation at Maynooth University (2021), and specialist
-                knowledge transfer at Tokyo University of the Arts (2019).
-              </p>
-<div class="tags">
-<span class="tag">Adult learning</span><span class="tag">VILT</span><span class="tag">Expert collaboration</span>
-</div>
-<a class="case-link" href="assets/workshops/index.html">Explore facilitated learning →</a>
-</div>
-<figure class="evidence-image">
-<a aria-label="Explore the Berlin workshop case study" href="assets/workshops/index.html">
-<img alt="Waiting as Listening, the workshop title graphic with overlapping spots of colour." decoding="async" height="715" loading="lazy" src="assets/workshops/waiting-as-listening.webp" width="1390"/>
-</a>
-<figcaption>Waiting as Listening · <a href="https://savvy-contemporary.com/en/events/2022/here-now-then-there/">SAVVY Contemporary workshop programme</a></figcaption>
-</figure>
-</article>
-<article class="card workshop-feature" id="hernoise">
-<div>
-<p class="kicker">04 / Knowledge architecture and digital resources</p>
-<h3>Her Noise Archive and SGFA research network</h3>
-<p class="meta">UAL · CRiSAP · Electra · 2010–present</p>
-<p>Archival cataloguing, digital publishing, guest-curator mentoring and international knowledge exchange.</p>
-<div class="tags">
-<span class="tag">Information architecture</span>
-<span class="tag">Digital publishing</span>
-<span class="tag">Accessibility</span>
-</div>
-<a class="case-link" href="assets/hernoise/index.html">Explore Her Noise →</a>
-</div>
-<div>
-<div class="stats hernoise-stats"><figure class="evidence-image"><img alt="Her Noise digital archive website" decoding="async" loading="lazy" src="assets/hernoise/images/hernoise-website.png"/><figcaption>Public-facing digital archive · full collection and reach data in the case study.</figcaption></figure></div>
-<p class="last"><a href="https://hernoise.org/" rel="noopener noreferrer" target="_blank">Visit the live website ↗</a></p>
-</div>
-</article>
-<article class="card portfolio-inclusion" id="inclusive"><div><p class="kicker">05 / Inclusive learning</p><h3>Student partnership and accessibility by design</h3><p>Accessibility by design, individual learner support and equivalent learning experiences in digital resources.</p><p class="last small">
-              Co-creation · learner support · accessible organisation
-            </p></div>
-<a class="case-link" href="assets/inclusive-learning/index.html">Explore inclusive learning →</a></article>
-</div>
-</section><section id="production-delivery"><p class="kicker">Core experience / Commercial production</p><h2>Quality-controlled content and project delivery</h2><div class="grid"><article class="card" id="production">
-<p class="kicker">06A / Enterprise content quality</p>
+<article class="card featured principal-third" id="workshops">
+<div class="principal-copy"><p class="kicker">03 / Learning experience and resource development</p><h3>Transforming specialist knowledge into learning experiences</h3>
+<p class="meta">Academic, professional and independent practice · ILT · VILT · Blended learning</p>
+<p>I develop structured, reusable multimedia learning materials and integrate them into classroom teaching, live virtual learning and independent enquiry. Her Noise is a digital educational resource I developed and used extensively in lectures and workshops.</p>
+<div class="tags"><span class="tag">Adult learning theories</span><span class="tag">Multimedia development</span><span class="tag">UDL</span><span class="tag">ADDIE &amp; SAM</span></div>
+<a class="case-link" href="assets/workshops/index.html">Explore learning experiences &amp; resources →</a>
+<p class="small related-links" id="hernoise"><strong>Featured resource:</strong> <a href="assets/hernoise/index.html">Her Noise Archive &amp; SGFA — detailed development evidence →</a> · <a href="https://hernoise.org/" rel="noopener noreferrer" target="_blank">Live educational website ↗</a></p></div>
+<div class="principal-media"><figure class="evidence-image case-preview"><a href="assets/workshops/index.html#hernoise-learning"><img alt="Her Noise website with its structured navigation and specialist digital resources" decoding="async" loading="lazy" src="assets/hernoise/images/hernoise-website.png"/></a><figcaption>Her Noise — reusable digital learning materials</figcaption></figure>
+<figure class="evidence-image case-preview"><a href="assets/workshops/index.html#berlin-workshop"><img alt="Workshop participants listening together at SAVVY Contemporary" decoding="async" loading="lazy" src="assets/workshops/photos/listening-at-savvy.webp"/></a><figcaption>Berlin — instructor-led participatory learning</figcaption></figure></div></article></div>
+</section><section id="practice"><p class="kicker">Methodology / Learning product lifecycle</p><h2>From learning needs to continuous improvement</h2><p class="lead">ADDIE provides a useful framework for understanding the complete development lifecycle across my professional practice.</p>
+<ol aria-label="ADDIE stages and portfolio evidence" class="process lifecycle">
+<li><strong>Analyse</strong>Identify learner needs and partner requirements.<a href="assets/curriculum/index.html#curriculum-funding">Needs analysis →</a></li>
+<li><strong>Design</strong>Align outcomes, activities and assessment.<a href="assets/curriculum/index.html#alignment">Constructive alignment →</a></li>
+<li><strong>Develop</strong>Produce structured digital and multimedia resources.<a href="assets/workshops/index.html#materials">Learning materials →</a></li>
+<li><strong>Implement</strong>Deliver ILT, virtual classroom and blended learning.<a href="assets/workshops/index.html#delivery-formats">Delivery formats →</a></li>
+<li><strong>Evaluate</strong>Review learner feedback, assessments and content quality.<a href="assets/eqpay4all/index.html#pilot">Pilot and feedback →</a></li></ol>
+<div class="iteration"><h3>SAM — iterative development</h3><p><strong>Prepare → prototype → review → refine.</strong> My work with international partners on multimedia prototypes, localisation and quality review illustrates iterative development and specialist collaboration.</p><a href="assets/eqpay4all/index.html#qa">See collaborative review and QA →</a></div>
+<p class="small">ADDIE and the Successive Approximation Model (SAM) are retrospective mappings of my work, not claims of formal model adoption. Social constructivism, Universal Design for Learning (UDL) and reflective learning are approaches I have used in teaching and facilitation.</p></section><section id="production-delivery"><p class="kicker">Supporting evidence / Cross-cutting competencies</p><h2 id="more-heading">Quality, project delivery and inclusive learning</h2><div class="grid supporting-grid competency-grid"><article class="card" id="production">
+<p class="kicker">Editorial quality assurance</p>
 <h3>TransPerfect / Dentsply Sirona</h3>
-<p>Quality-checked multilingual AEM content for 12 Latin American markets and India, coordinating localisation, defect resolution and controlled publishing.</p>
-<p class="last small">
-              Editorial review · localisation · controlled publishing
-            </p>
+<p>I reviewed multilingual AEM content against enterprise requirements, identified defects and coordinated localisation corrections and controlled publishing.</p>
+<p class="last small">Specifications · issue tracking · review · change control</p>
 <a class="case-link" href="assets/quality-assurance/index.html">Explore enterprise QA →</a></article><article class="card" id="delivery">
-<p class="kicker">06B / Collaborative project delivery</p>
+<p class="kicker">Project management</p>
 <h3>Managing resources and specialist inputs</h3>
-<p>Coordinated partner deliverables, milestones, staff timesheets, expenses and payment claims within a seven-partner Erasmus+ consortium.</p>
-<p class="last small">
-              SME collaboration · schedules · expenditure · change tracking
-            </p>
-<a class="case-link" href="assets/project-management/index.html">Explore project delivery →</a></article></div></section>
-
+<p>I coordinated international partner deliverables, milestones, staff timesheets, expenses and payment claims within a seven-partner Erasmus+ consortium.</p>
+<p class="last small">SME collaboration · timelines · expenditure tracking</p>
+<a class="case-link" href="assets/project-management/index.html">Explore project delivery →</a></article><article class="card" id="inclusive"><div><p class="kicker">Cross-cutting / Inclusive learning</p><h3>Accessibility and learner-centred design</h3><p>I integrate accessibility, UDL and individual learner support into teaching and digital learning resource development.</p><p class="last small">Accessible organisation · equivalent learning experiences</p></div>
+<a class="case-link" href="assets/inclusive-learning/index.html">Explore inclusive learning →</a></article></div></section>
 <section id="articulate">
-<p class="kicker">07 / Continuing professional development · December 2026</p>
-<h2>Articulate Rise and Storyline</h2><p class="lead">These recent independent prototypes apply my established experience in instructional design and editorial quality assurance to new authoring tools. They demonstrate my approach to learning new tools, rather than represent previous commercial Articulate production.</p>
+<p class="kicker">Continuing professional development · December 2026</p>
+<h2>Articulate Rise, Storyline and responsible AI</h2><p class="lead">These independent prototypes apply my established instructional design and editorial QA practice to new authoring tools. They demonstrate current professional development, not previous commercial Articulate production.</p>
 <div class="card featured" id="rise">
 <h3>01 / Quality Assurance in Digital Learning</h3>
 <div class="course-overview">
@@ -693,26 +650,11 @@
 <span class="tag">Editorial judgement</span>
 </div><p class="small last">Tool selection: Rise supports structured course delivery; Storyline enables more customised, slide-based interactions. This fictional scenario is not a representation of any employer’s internal procedures.</p></div></details>
 <p class="portfolio-takeaway"><strong>Design focus:</strong> applied editorial judgement, response-specific feedback and SME validation. Both prototypes are independent learning demonstrations developed in December 2026.</p></article>
-<article class="card featured portfolio-ai" id="ai-development"><p class="kicker">Responsible AI-assisted development</p><h3>AI supports the work; the author remains accountable</h3><p>I used ChatGPT as a drafting and design partner while developing these portfolio demonstrations: refining learning objectives, considering interaction choices, drafting fictional QA scenarios and exploring feedback. I implemented the activities in Rise and Storyline.</p><details class="portfolio-expand"><summary>Example workflow and safeguards</summary><div class="portfolio-expand-body"><p><strong>Example:</strong> the fictional QA screen connects four quality dimensions to a practical review task. The visual and text routes preserve the same evidence and independent reasoning before feedback.</p><ol class="portfolio-flow"><li><strong>Define</strong> Learning objectives and approved source material</li><li><strong>Draft</strong> Generate or refine possible content and activities</li><li><strong>Review</strong> Check accuracy, relevance, terminology and assessment alignment</li><li><strong>Validate</strong> Human editorial review, SME input where needed, accessibility and functional testing</li><li><strong>Release</strong> Document corrections and approve the final product</li></ol><p class="small">The workflow describes a proposed application to professional certification content. The prototypes use fictional material; no employer's confidential source content is reproduced. No time-saving metrics, formal SME approval or independent compliance certification are claimed.</p></div></details></article></section><section id="practice">
-<p class="kicker">Professional learning product development</p>
-<h2>Transferable instructional design practice</h2>
-<div aria-label="Learning product lifecycle" class="process">
-<div><strong>Analyse</strong>Audience, needs and requirements</div>
-<div><strong>Design</strong>Outcomes, activities and assessment</div>
-<div>
-<strong>Develop</strong>Learning resources and digital content
-          </div>
-<div><strong>Implement</strong>Training, deployment and support</div>
-<div><strong>Evaluate</strong>Feedback, review and refinement</div>
-</div>
-<p class="small">
-          Retrospective ADDIE mapping of existing practice; prototype review
-          also demonstrates iterative design. This is not a claim of formal
-          ADDIE or SAM implementation.
-        </p>
-<p class="toolset"><strong>Established tools:</strong> Moodle · HTML/CSS/JavaScript · WordPress · AEM · Jira · Confluence · ServiceNow · multimedia production. <strong>Recent professional development:</strong> Articulate Rise 360 · Articulate Storyline 360.</p>
-<p class="portfolio-takeaway"><strong>Professional focus:</strong> translate complex subject matter into structured learning, collaborate with specialists, and deliver accurate, accessible resources through controlled production.</p></section>
-</main>
+<article class="card featured portfolio-ai" id="ai-development"><p class="kicker">Responsible AI-assisted development</p><h3>AI supports the work; the author remains accountable</h3><p>I used ChatGPT to accelerate initial drafting and explore learning objectives, interaction choices, fictional QA scenarios and feedback options. I implemented the activities in Rise and Storyline, reviewing the outputs for alignment, accuracy and accessibility. Human review remains essential; time and cost savings have not been measured.</p><details class="portfolio-expand"><summary>Example workflow and safeguards</summary><div class="portfolio-expand-body"><p><strong>Example:</strong> the fictional QA screen connects four quality dimensions to a practical review task. The visual and text routes preserve the same evidence and independent reasoning before feedback.</p><ol class="portfolio-flow"><li><strong>Define</strong> Learning objectives and approved source material</li><li><strong>Draft</strong> Generate or refine possible content and activities</li><li><strong>Review</strong> Check accuracy, relevance, terminology and assessment alignment</li><li><strong>Validate</strong> Human editorial review, SME input where needed, accessibility and functional testing</li><li><strong>Release</strong> Document corrections and approve the final product</li></ol><p class="small">The workflow describes a proposed application to professional certification content. The prototypes use fictional material; no employer's confidential source content is reproduced. No time-saving metrics, formal SME approval or independent compliance certification are claimed.</p></div></details></article></section>
+<section id="requirements"><p class="kicker">Role alignment / Evidence navigation</p><h2>Mapping my experience to the Senior Learning Associate role</h2><p class="lead">The three principal case studies establish my instructional design experience. The supporting evidence addresses collaborative production, quality, project delivery and emerging authoring technologies.</p>
+<details class="portfolio-expand"><summary>Evidence matrix — six responsibilities and two experience requirements</summary><div class="portfolio-expand-body"><p class="matrix-legend"><span class="level-mark level-2">P</span> Primary evidence <span class="level-mark level-1">S</span> Supporting evidence <span class="level-mark level-0">—</span> Not a focus</p><div aria-label="Role requirement evidence matrix" class="portfolio-table-wrap" role="region" tabindex="0"><table class="portfolio-table evidence-matrix"><caption>Evidence allocation across the portfolio (not a competency score)</caption><thead><tr><th scope="col">Role requirement</th><th scope="col"><a aria-label="EqualPay4All" href="#eqpay">EqPay</a></th><th scope="col"><a aria-label="UAL curriculum" href="#curriculum">UAL</a></th><th scope="col"><a aria-label="Learning experiences and resources" href="#workshops">Resources</a></th><th scope="col"><a aria-label="Editorial quality assurance" href="#production">QA</a></th><th scope="col"><a aria-label="Project management" href="#delivery">PM</a></th><th scope="col"><a aria-label="Articulate and AI" href="#articulate">AI</a></th></tr></thead><tbody><tr><th scope="row">1. Learning products, adult learning and multimedia</th><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td></tr><tr><th scope="row">2. Cross-functional teams, specifications, quality, changelogs and corrections</th><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td></tr><tr><th scope="row">3. Continuous improvement, current methods and feedback</th><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td></tr><tr><th scope="row">4. Timelines, budget and accurate expenditure tracking</th><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td></tr><tr><th scope="row">5. SME meetings, collaborative development and review</th><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td></tr><tr><th scope="row">6. AI-assisted development, efficiency and quality</th><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td></tr><tr><th scope="row">7. ILT, VILT and blended learning solutions</th><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td></tr><tr><th scope="row">8. ADDIE and SAM methodologies</th><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td><td class="level-2"><span aria-label="Primary evidence" class="level-mark">P</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-0"><span aria-label="Not a focus" class="level-mark">—</span></td><td class="level-1"><span aria-label="Supporting evidence" class="level-mark">S</span></td></tr></tbody></table></div><p class="small">The examples show transferable capabilities for certification-specific Official Training Materials; they are not prior PeopleCert certification materials. Formal certification quality compliance and quantified AI savings are not claimed. SME meeting and review evidence is strongest in EqualPay4All.</p></div></details>
+<details class="portfolio-expand" id="walkthrough"><summary>Suggested interview walkthrough — 20 minutes</summary><div class="portfolio-expand-body"><div class="route-links"><a href="#profile"><b>01</b> Introduction <small>1 min</small></a><a href="assets/eqpay4all/index.html"><b>02</b> EqualPay4All <small>5 min</small></a><a href="assets/curriculum/index.html"><b>03</b> UAL <small>4 min</small></a><a href="assets/workshops/index.html"><b>04</b> Learning resources &amp; delivery <small>4 min</small></a><a href="#production-delivery"><b>05</b> Quality &amp; project delivery <small>3 min</small></a><a href="#articulate"><b>06</b> Articulate &amp; AI <small>2 min</small></a><a href="#closing"><b>07</b> Conclusion <small>1 min</small></a></div><p class="small">Supporting documents are available for discussion. The full route is 20 minutes before questions.</p></div></details>
+<p class="toolset"><strong>Established tools:</strong> Moodle · HTML/CSS/JavaScript · WordPress · AEM · Jira · Confluence · ServiceNow · multimedia production. <strong>Recent professional development:</strong> Articulate Rise 360 · Articulate Storyline 360 · AI-assisted development.</p><p class="portfolio-takeaway" id="closing"><strong>Professional focus:</strong> develop accurate, accessible and practically applicable learning products, collaborate with specialists, and improve resources through controlled production and feedback.</p></section></main>
 <footer>
       Lee Ingleton · Selected learning design work · December 2026
     </footer>
