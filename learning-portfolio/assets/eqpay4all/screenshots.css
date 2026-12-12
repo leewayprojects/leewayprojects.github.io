@@ -1,0 +1,26 @@
+
+/* EqPay4All evidence presentation — scoped to this case study. */
+.eq-hero-image {margin:20px 0 0;background:var(--white,#fff);padding:16px;border:1px solid var(--line,#cdd8e9);border-radius:8px;}
+.eq-hero-image img,.eq-shot img,.eq-manual img {display:block;width:100%;height:auto;border-radius:4px;}
+.eq-hero-image figcaption,.eq-shot figcaption,.eq-manual figcaption {margin-top:8px;}
+.eq-shot-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0;align-items:start;}
+.eq-shot {margin:0;padding:16px;background:var(--white,#fff);border:1px solid var(--line,#cdd8e9);border-top:3px solid var(--accent,#214f9a);border-radius:8px;min-width:0;}
+.eq-shot h3 {margin-bottom:8px;}
+.eq-shot .section-label {margin-bottom:6px;}
+.eq-shot a.eq-image-link,.eq-hero-image a.eq-image-link,.eq-manual a.eq-image-link {display:block;}
+.eq-shot img {border:1px solid var(--line,#cdd8e9);}
+.eq-shot p:last-child {margin:8px 0 0;}
+.eq-manual {display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:20px;align-items:center;margin:20px 0;padding:18px;border:1px solid var(--line,#cdd8e9);border-radius:8px;background:var(--white,#fff);}
+.eq-manual figure {margin:0;}
+.eq-manual p:last-child {margin-bottom:0;}
+.eq-actions {display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:16px 0 0;}
+.eq-gallery .eq-shot img {aspect-ratio:16/10;object-fit:contain;background:#f5f7fb;}
+.eq-gallery .eq-shot {height:100%;}
+.eq-gallery .eq-shot-grid {grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;}
+.eq-gallery .eq-shot h3 {font-size:1rem;}
+.eq-gallery .eq-shot figcaption {overflow-wrap:anywhere;}
+.eq-gallery .eq-shot .section-label {letter-spacing:.08em;}
+.eq-gallery nav a {white-space:normal;}
+@media(max-width:850px){.eq-gallery .eq-shot-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.eq-shot-grid,.eq-gallery .eq-shot-grid,.eq-manual{grid-template-columns:minmax(0,1fr)}.eq-manual figure{max-width:180px}.eq-hero-image,.eq-shot{padding:10px}}
+@media print{.eq-shot,.eq-hero-image,.eq-manual{break-inside:avoid}.eq-actions{display:none}}

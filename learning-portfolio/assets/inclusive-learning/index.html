@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="noindex, nofollow, noarchive" name="robots"/><meta content="no-referrer" name="referrer"/><title>Inclusive and accessible learning | Lee Ingleton — Learning Design Portfolio</title><style>
+      :root {
+        --ink: #172a38;
+        --muted: #455967;
+        --accent: #176d6b;
+        --paper: #f5f4ef;
+        --white: #fff;
+        --line: #cbd5d3;
+        --soft: #e6efeb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          16px/1.6 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+      a:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #b66b20;
+        outline-offset: 4px;
+      }
+      .skip {
+        position: absolute;
+        left: 1rem;
+        top: -8rem;
+        background: white;
+        padding: 0.5rem;
+        z-index: 10;
+      }
+      .skip:focus {
+        top: 1rem;
+      }
+      header {
+        background: #19363d;
+        color: white;
+        padding: 22px max(5vw, 24px);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header strong {
+        letter-spacing: 0.07em;
+      }
+      header small {
+        color: #d9e8e4;
+      }
+      header a {
+        color: white;
+        font-size: 0.88rem;
+      }
+      nav {
+        background: white;
+        border-bottom: 1px solid var(--line);
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        padding: 12px max(5vw, 24px);
+        display: flex;
+        gap: 12px 24px;
+        flex-wrap: wrap;
+        font-size: 0.87rem;
+        font-weight: 650;
+      }
+      nav a {
+        text-decoration: none;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      main {
+        max-width: 1120px;
+        margin: auto;
+        padding: 0 36px 48px;
+      }
+      section {
+        padding: 34px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      [id] {
+        scroll-margin-top: 100px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+      h1 {
+        font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+        line-height: 1.04;
+        letter-spacing: -0.05em;
+        margin-bottom: 16px;
+        max-width: 900px;
+      }
+      h2 {
+        font-size: clamp(1.55rem, 3vw, 2.2rem);
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+        margin-bottom: 12px;
+      }
+      h3 {
+        font-size: 1.18rem;
+        line-height: 1.25;
+        margin-bottom: 9px;
+      }
+      p {
+        margin-bottom: 12px;
+      }
+      .kicker {
+        color: var(--accent);
+        font-weight: 750;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+        font-size: 0.73rem;
+        margin-bottom: 10px;
+      }
+      .lead {
+        font-size: 1.12rem;
+        max-width: 850px;
+        color: var(--muted);
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-bottom: 14px;
+      }
+      .hero {
+        padding-top: 38px;
+      }
+      .credentials {
+        font-weight: 650;
+        font-size: 0.94rem;
+        margin-bottom: 18px;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin: 18px 0 0;
+      }
+      .stat {
+        background: white;
+        border-top: 3px solid var(--accent);
+        padding: 13px 15px;
+        min-width: 0;
+      }
+      .stat strong {
+        font-size: 1.6rem;
+        line-height: 1.2;
+        display: block;
+      }
+      .stat span {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+      }
+      .card {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 22px;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .featured {
+        border-top: 3px solid var(--accent);
+      }
+      .card p {
+        max-width: 100%;
+      }
+      .card .meta {
+        margin-bottom: 12px;
+      }
+      .card ul {
+        margin: 0 0 15px;
+        padding-left: 19px;
+      }
+      .card li {
+        margin: 3px 0;
+      }
+      .tags {
+        margin: 5px 0 13px;
+      }
+      .tag {
+        display: inline-block;
+        background: var(--soft);
+        color: #204e4c;
+        font-size: 0.77rem;
+        font-weight: 650;
+        padding: 3px 8px;
+        border-radius: 3px;
+        margin: 0 4px 5px 0;
+      }
+      .case-link {
+        display: inline-block;
+        background: var(--accent);
+        color: white;
+        padding: 10px 15px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 650;
+        font-size: 0.92rem;
+        margin-top: auto;
+      }
+      .case-link:hover {
+        background: #104c4a;
+      }
+      .card .last {
+        margin-bottom: 0;
+      }
+      .metrics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 24px;
+        margin: 2px 0 14px;
+      }
+      .metrics div {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .metrics strong {
+        display: block;
+        color: var(--ink);
+        font-size: 1.42rem;
+        line-height: 1.2;
+      }
+      .small {
+        color: var(--muted);
+        font-size: 0.84rem;
+      }
+      .process {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 8px;
+        margin: 16px 0;
+      }
+      .process div {
+        border-top: 2px solid var(--accent);
+        background: white;
+        padding: 12px;
+        font-size: 0.83rem;
+      }
+      .process strong {
+        display: block;
+        color: var(--accent);
+        margin-bottom: 4px;
+      }
+      .toolset {
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      footer {
+        max-width: 1120px;
+        margin: auto;
+        padding: 0 36px 28px;
+        color: var(--muted);
+        font-size: 0.83rem;
+      }
+      @media (max-width: 680px) {
+        main {
+          padding: 0 20px 34px;
+        }
+        header {
+          padding: 18px 20px;
+        }
+        nav {
+          position: static;
+          padding: 11px 20px;
+          gap: 9px 16px;
+        }
+        section {
+          padding: 28px 0;
+        }
+        [id] {
+          scroll-margin-top: 12px;
+        }
+        .hero {
+          padding-top: 28px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .card {
+          padding: 18px;
+        }
+        .stats {
+          gap: 7px;
+        }
+        .stat {
+          padding: 10px 8px;
+        }
+        .stat strong {
+          font-size: 1.22rem;
+        }
+        .stat span {
+          font-size: 0.76rem;
+        }
+        .process {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        footer {
+          padding: 0 20px 22px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          font-size: 10pt;
+        }
+        header,
+        nav,
+        footer,
+        .skip {
+          display: none;
+        }
+        main {
+          max-width: none;
+          padding: 0;
+        }
+        section {
+          padding: 14px 0;
+          break-inside: avoid;
+        }
+        h1 {
+          font-size: 30pt;
+        }
+        h2 {
+          font-size: 18pt;
+        }
+        .card {
+          padding: 12px;
+          break-inside: avoid;
+        }
+        .grid {
+          gap: 10px;
+        }
+        .case-link {
+          background: white;
+          color: var(--ink);
+          padding: 0;
+          text-decoration: underline;
+        }
+        .process div {
+          padding: 7px;
+        }
+        .stat {
+          padding: 8px;
+        }
+      }
+      :root {
+        --ink: #172a43;
+        --muted: #43566b;
+        --accent: #214f9a;
+        --paper: #f5f7fb;
+        --line: #cdd8e9;
+        --soft: #e8effb;
+      }
+      header { background: #172a43; }
+      header small { color: #dce7f8; }
+      main > section { border-bottom-color: #9db4dc; }
+      .tag { color: #254470; }
+      .case-link:hover { background: #173a72; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; align-items: center; margin: 1.2rem 0; }
+      .hero-actions a { font-weight: 650; }
+      .evidence-image { margin: 0 0 1rem; width: 100%; }
+      .evidence-image img { display: block; width: 100%; height: auto; background: var(--soft); border: 1px solid var(--line); border-radius: .4rem; }
+      .evidence-image figcaption { margin-top: .35rem; color: var(--muted); font-size: .82rem; }
+      .case-preview img { height: auto; aspect-ratio: 2 / 1; object-fit: contain; }
+      .supporting-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .workshop-feature { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1.5rem; border-top: 3px solid var(--accent); }
+      .workshop-feature .evidence-image { margin: 0; }
+      .workshop-feature img { width: 100%; }
+      .workshop-feature .case-link { margin-top: .2rem; }
+      .course-overview { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; gap: 1.5rem; width: 100%; }
+      .course-overview .case-link { margin: .25rem 0 1rem; }
+      .course-cover img { aspect-ratio: 16 / 9; object-fit: cover; }
+      .qa-exercise { margin-top: 1.4rem; padding: 1.15rem; width: 100%; background: var(--soft); border-radius: .45rem; border-top: 2px solid var(--accent); }
+      .qa-exercise figure { max-width: 42rem; }
+      .qa-exercise details + details { border-top: 1px solid #adc1e3; }
+      .qa-exercise summary { cursor: pointer; color: var(--accent); font-weight: 650; padding: .65rem 0; }
+      summary:focus-visible { outline: 3px solid #b66b20; outline-offset: 3px; }
+      .detail-body dt { font-weight: 700; }
+      .detail-body dd { margin: 0 0 .6rem; }
+      @media (max-width: 800px) { .supporting-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (max-width: 680px) {
+        .supporting-grid, .workshop-feature, .course-overview { grid-template-columns: 1fr; }
+        .workshop-feature { gap: 1rem; }
+        .course-overview { gap: .35rem; }
+      }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      @media print { .hero-actions { display: none; } .evidence-image { break-inside: avoid; } }
+    
+    .examples{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}.examples .card{border-top:3px solid var(--accent)}.examples h3{font-size:1.35rem}.examples .source-links{margin-top:auto;padding-top:8px;font-size:.88rem}.source-links a{display:block;margin:4px 0}.role{font-weight:650;font-size:.9rem}.sequence{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 18px}.sequence div{background:var(--soft);border-top:2px solid var(--accent);padding:12px;font-size:.87rem}.sequence strong{display:block;margin-bottom:4px}.detail{border:1px solid var(--line);background:white;border-radius:6px;margin:10px 0}.detail summary{cursor:pointer;color:var(--accent);font-weight:650;padding:14px 18px}.detail[open] summary{border-bottom:1px solid var(--line)}.detail-content{padding:18px}.detail-content p:last-child{margin-bottom:0}.timeline{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px 14px;margin:0}.timeline dt{font-weight:700;color:var(--accent)}.timeline dd{margin:0}.note{border-left:3px solid var(--accent);padding:12px 16px;background:var(--soft);margin-top:16px}.case-return{margin-top:18px}
+    @media(max-width:900px){.examples{grid-template-columns:1fr}.examples .card{padding:20px}.sequence{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:680px){.examples .card,.detail-content{padding:15px}.timeline{grid-template-columns:52px minmax(0,1fr)}.sequence{gap:7px}.sequence div{padding:9px}}
+    @media print{.examples{grid-template-columns:repeat(3,minmax(0,1fr))}.detail{break-inside:avoid}.examples .card{padding:10px}}
+
+    .stats.archive-stats{grid-template-columns:repeat(4,minmax(0,1fr))}.archive-stats .stat strong{font-size:clamp(1.35rem,3vw,2rem)}.archive-stats .stat span{display:block}.example-links{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 0}.example-links .case-link{margin:0}.source-links{overflow-wrap:anywhere}.detail-content li{margin:5px 0}.sequence{margin-bottom:8px}.examples .card{min-height:0}.source-note{margin-top:12px}
+    @media(max-width:680px){.stats.archive-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.archive-stats .stat{padding:12px}.example-links{flex-direction:column;align-items:flex-start}}
+
+    /* Case study layout, using the homepage design system. */
+    .examples { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    .examples h3 { font-size: 1.18rem; line-height: 1.25; }
+    .archive-stats .stat strong { font-size: 1.6rem; }
+    .sequence div { background: white; font-size: .83rem; }
+    .sequence strong { color: var(--accent); }
+    .detail { border-color: var(--line); }
+    .example-links { margin: 1.2rem 0; gap: .55rem 1.25rem; }
+    .example-links .case-link + .case-link { color: var(--accent); background: white; border: 1px solid var(--accent); }
+    .example-links .case-link + .case-link:hover { background: var(--soft); }
+    @media (max-width: 900px) { .examples { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) { .archive-stats .stat strong { font-size: 1.22rem; } .example-links { gap: .55rem; } }
+    @media print { .examples { grid-template-columns: repeat(3,minmax(0,1fr)); } .example-links .case-link + .case-link { border: 0; color: var(--ink); } }
+  
+.evidence-gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
+.evidence-gallery .card {padding:16px;gap:4px}.evidence-gallery .card h3{margin-bottom:5px}
+.evidence-gallery figure{margin:0 0 8px;width:100%}.evidence-gallery figure[hidden]{display:none}
+.evidence-gallery img{width:100%;height:auto;max-height:300px;object-fit:contain;display:block;border:1px solid var(--line);border-radius:4px;background:var(--soft)}
+.evidence-gallery figcaption{font-size:.79rem;color:var(--muted);margin:5px 0 0}.evidence-gallery a{margin-top:auto}
+.stat span{display:block}.grid .card{min-width:0}.card a,.detail-content a{overflow-wrap:anywhere}
+@media(max-width:680px){.evidence-gallery{grid-template-columns:1fr}}
+</style><link href="../interview.css" rel="stylesheet"/></head><body><a class="skip" href="#main">Skip to content</a><header><div><strong>LEE INGLETON</strong><br/><small>Learning design &amp; digital learning</small></div><a href="../../index.html#inclusive">← Back to portfolio</a></header><nav aria-label="Case study navigation"><a href="#overview">Overview</a><a href="#practice">My contribution</a><a href="#details">Further evidence</a></nav><main id="main"><section class="hero" id="overview"><p class="kicker">Case study 05 / Learner-centred design</p><h1>Inclusive and accessible learning</h1><p class="meta">UAL · Still Waiting · Her Noise · Articulate Rise 360</p><p class="lead">Design for participation: offer equivalent routes through learning evidence, support independent judgement and respond to individual learner needs without reducing the learning challenge.</p></section><section id="practice"><p class="kicker">01 / My contribution</p><h2>Learning product development in practice</h2><div class="grid"><article class="card featured"><p class="kicker">Learner support and participation</p><h3>Design with learners, not just for them</h3><p>Student partnership, pastoral guidance, widening-participation teaching and help accessing disability services informed my approach to inclusive learning. The funded Still Waiting curriculum project is documented in the curriculum case study.</p><a href="../curriculum/index.html#curriculum-funding">Explore the funded curriculum project →</a></article><article class="card featured"><p class="kicker">Accessibility by design</p><h3>Equivalent learning experience</h3><p>In my Rise course, learners can inspect a sample screen visually or through an equivalent text representation before revealing the findings. Both routes require independent analysis of the same evidence.</p><a href="../../index.html#qa-exercise">Try the QA exercise →</a><figure class="evidence-image portfolio-preview"><img alt="Fictional lesson screen containing four quality issues; a complete text equivalent is available in the linked exercise." loading="lazy" src="../qa-review-practice-screen.png"/><figcaption>Same evidence, same learning objective, different representation.</figcaption></figure></article></div><div class="note"><strong>Design principle:</strong> Accessibility should preserve the educational experience, not merely provide access to the information.</div><div class="portfolio-flow-grid"><div><strong>Same objective</strong>Identify and prioritise QA defects.</div><div><strong>Equivalent evidence</strong>Visual or text-based review.</div><div><strong>Independent analysis</strong>Reason before seeing the feedback.</div></div></section><section id="details"><p class="kicker">Supporting evidence</p><h2>Further detail</h2><details class="detail"><summary>Student-led curriculum review</summary><div class="detail-content"><p>Student-led curriculum review and the resulting creative outputs are documented, with independent references, in the <a href="../curriculum/index.html#curriculum-funding">curriculum case study</a>.</p></div></details><details class="detail"><summary>Learner support and participation</summary><div class="detail-content"><p>As BA2 Year Tutor in 2015, I supported a cohort of approximately 40, including pastoral support and helping students engage with disability services. I also contributed to widening-participation teaching and practical learning in UAL’s 2017 spring and summer programmes.</p></div></details><details class="detail"><summary>Accessibility and digital resources</summary><div class="detail-content"><p>Her Noise’s accessibility statement documents my work on website structure and usability. The Rise exercise demonstrates equivalent access to the evidence and independent reasoning. Keyboard operation and screen-reader behaviour should be verified before claiming formal accessibility compliance.</p><p><a href="https://hernoise.org/accessibility-statement/" rel="noopener noreferrer" target="_blank">Her Noise accessibility statement ↗</a></p></div></details><p class="case-return"><a href="../curriculum/index.html">UAL curriculum and assessment →</a> · <a href="../../index.html#articulate">Rise learning product →</a></p><p class="case-return"><a href="../../index.html#inclusive">← Return to learning design portfolio</a></p></section></main><footer>Lee Ingleton · Selected learning design work · December 2026</footer><script defer="" src="../interview.js"></script></body></html>

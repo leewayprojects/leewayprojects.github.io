@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex, nofollow, noarchive" name="robots"/>
+<meta content="no-referrer" name="referrer"/>
+<title>Her Noise and SGFA | Lee Ingleton — Learning Design Portfolio</title>
+<style>
+      :root {
+        --ink: #172a38;
+        --muted: #455967;
+        --accent: #176d6b;
+        --paper: #f5f4ef;
+        --white: #fff;
+        --line: #cbd5d3;
+        --soft: #e6efeb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          16px/1.6 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+      a:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #b66b20;
+        outline-offset: 4px;
+      }
+      .skip {
+        position: absolute;
+        left: 1rem;
+        top: -8rem;
+        background: white;
+        padding: 0.5rem;
+        z-index: 10;
+      }
+      .skip:focus {
+        top: 1rem;
+      }
+      header {
+        background: #19363d;
+        color: white;
+        padding: 22px max(5vw, 24px);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header strong {
+        letter-spacing: 0.07em;
+      }
+      header small {
+        color: #d9e8e4;
+      }
+      header a {
+        color: white;
+        font-size: 0.88rem;
+      }
+      nav {
+        background: white;
+        border-bottom: 1px solid var(--line);
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        padding: 12px max(5vw, 24px);
+        display: flex;
+        gap: 12px 24px;
+        flex-wrap: wrap;
+        font-size: 0.87rem;
+        font-weight: 650;
+      }
+      nav a {
+        text-decoration: none;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      main {
+        max-width: 1120px;
+        margin: auto;
+        padding: 0 36px 48px;
+      }
+      section {
+        padding: 34px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      [id] {
+        scroll-margin-top: 100px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+      h1 {
+        font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+        line-height: 1.04;
+        letter-spacing: -0.05em;
+        margin-bottom: 16px;
+        max-width: 900px;
+      }
+      h2 {
+        font-size: clamp(1.55rem, 3vw, 2.2rem);
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+        margin-bottom: 12px;
+      }
+      h3 {
+        font-size: 1.18rem;
+        line-height: 1.25;
+        margin-bottom: 9px;
+      }
+      p {
+        margin-bottom: 12px;
+      }
+      .kicker {
+        color: var(--accent);
+        font-weight: 750;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+        font-size: 0.73rem;
+        margin-bottom: 10px;
+      }
+      .lead {
+        font-size: 1.12rem;
+        max-width: 850px;
+        color: var(--muted);
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-bottom: 14px;
+      }
+      .hero {
+        padding-top: 38px;
+      }
+      .credentials {
+        font-weight: 650;
+        font-size: 0.94rem;
+        margin-bottom: 18px;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin: 18px 0 0;
+      }
+      .stat {
+        background: white;
+        border-top: 3px solid var(--accent);
+        padding: 13px 15px;
+        min-width: 0;
+      }
+      .stat strong {
+        font-size: 1.6rem;
+        line-height: 1.2;
+        display: block;
+      }
+      .stat span {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+      }
+      .card {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 22px;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .featured {
+        border-top: 3px solid var(--accent);
+      }
+      .card p {
+        max-width: 100%;
+      }
+      .card .meta {
+        margin-bottom: 12px;
+      }
+      .card ul {
+        margin: 0 0 15px;
+        padding-left: 19px;
+      }
+      .card li {
+        margin: 3px 0;
+      }
+      .tags {
+        margin: 5px 0 13px;
+      }
+      .tag {
+        display: inline-block;
+        background: var(--soft);
+        color: #204e4c;
+        font-size: 0.77rem;
+        font-weight: 650;
+        padding: 3px 8px;
+        border-radius: 3px;
+        margin: 0 4px 5px 0;
+      }
+      .case-link {
+        display: inline-block;
+        background: var(--accent);
+        color: white;
+        padding: 10px 15px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 650;
+        font-size: 0.92rem;
+        margin-top: auto;
+      }
+      .case-link:hover {
+        background: #104c4a;
+      }
+      .card .last {
+        margin-bottom: 0;
+      }
+      .metrics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 24px;
+        margin: 2px 0 14px;
+      }
+      .metrics div {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .metrics strong {
+        display: block;
+        color: var(--ink);
+        font-size: 1.42rem;
+        line-height: 1.2;
+      }
+      .small {
+        color: var(--muted);
+        font-size: 0.84rem;
+      }
+      .process {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 8px;
+        margin: 16px 0;
+      }
+      .process div {
+        border-top: 2px solid var(--accent);
+        background: white;
+        padding: 12px;
+        font-size: 0.83rem;
+      }
+      .process strong {
+        display: block;
+        color: var(--accent);
+        margin-bottom: 4px;
+      }
+      .toolset {
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      footer {
+        max-width: 1120px;
+        margin: auto;
+        padding: 0 36px 28px;
+        color: var(--muted);
+        font-size: 0.83rem;
+      }
+      @media (max-width: 680px) {
+        main {
+          padding: 0 20px 34px;
+        }
+        header {
+          padding: 18px 20px;
+        }
+        nav {
+          position: static;
+          padding: 11px 20px;
+          gap: 9px 16px;
+        }
+        section {
+          padding: 28px 0;
+        }
+        [id] {
+          scroll-margin-top: 12px;
+        }
+        .hero {
+          padding-top: 28px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .card {
+          padding: 18px;
+        }
+        .stats {
+          gap: 7px;
+        }
+        .stat {
+          padding: 10px 8px;
+        }
+        .stat strong {
+          font-size: 1.22rem;
+        }
+        .stat span {
+          font-size: 0.76rem;
+        }
+        .process {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        footer {
+          padding: 0 20px 22px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          font-size: 10pt;
+        }
+        header,
+        nav,
+        footer,
+        .skip {
+          display: none;
+        }
+        main {
+          max-width: none;
+          padding: 0;
+        }
+        section {
+          padding: 14px 0;
+          break-inside: avoid;
+        }
+        h1 {
+          font-size: 30pt;
+        }
+        h2 {
+          font-size: 18pt;
+        }
+        .card {
+          padding: 12px;
+          break-inside: avoid;
+        }
+        .grid {
+          gap: 10px;
+        }
+        .case-link {
+          background: white;
+          color: var(--ink);
+          padding: 0;
+          text-decoration: underline;
+        }
+        .process div {
+          padding: 7px;
+        }
+        .stat {
+          padding: 8px;
+        }
+      }
+      :root {
+        --ink: #172a43;
+        --muted: #43566b;
+        --accent: #214f9a;
+        --paper: #f5f7fb;
+        --line: #cdd8e9;
+        --soft: #e8effb;
+      }
+      header {
+        background: #172a43;
+      }
+      header small {
+        color: #dce7f8;
+      }
+      main > section {
+        border-bottom-color: #9db4dc;
+      }
+      .tag {
+        color: #254470;
+      }
+      .case-link:hover {
+        background: #173a72;
+      }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.55rem 1.25rem;
+        align-items: center;
+        margin: 1.2rem 0;
+      }
+      .hero-actions a {
+        font-weight: 650;
+      }
+      .evidence-image {
+        margin: 0 0 1rem;
+        width: 100%;
+      }
+      .evidence-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        background: var(--soft);
+        border: 1px solid var(--line);
+        border-radius: 0.4rem;
+      }
+      .evidence-image figcaption {
+        margin-top: 0.35rem;
+        color: var(--muted);
+        font-size: 0.82rem;
+      }
+      .case-preview img {
+        height: auto;
+        aspect-ratio: 2 / 1;
+        object-fit: contain;
+      }
+      .supporting-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .workshop-feature {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
+        gap: 1.5rem;
+        border-top: 3px solid var(--accent);
+      }
+      .workshop-feature .evidence-image {
+        margin: 0;
+      }
+      .workshop-feature img {
+        width: 100%;
+      }
+      .workshop-feature .case-link {
+        margin-top: 0.2rem;
+      }
+      .course-overview {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        align-items: start;
+        gap: 1.5rem;
+        width: 100%;
+      }
+      .course-overview .case-link {
+        margin: 0.25rem 0 1rem;
+      }
+      .course-cover img {
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
+      .qa-exercise {
+        margin-top: 1.4rem;
+        padding: 1.15rem;
+        width: 100%;
+        background: var(--soft);
+        border-radius: 0.45rem;
+        border-top: 2px solid var(--accent);
+      }
+      .qa-exercise figure {
+        max-width: 42rem;
+      }
+      .qa-exercise details + details {
+        border-top: 1px solid #adc1e3;
+      }
+      .qa-exercise summary {
+        cursor: pointer;
+        color: var(--accent);
+        font-weight: 650;
+        padding: 0.65rem 0;
+      }
+      summary:focus-visible {
+        outline: 3px solid #b66b20;
+        outline-offset: 3px;
+      }
+      .detail-body dt {
+        font-weight: 700;
+      }
+      .detail-body dd {
+        margin: 0 0 0.6rem;
+      }
+      @media (max-width: 800px) {
+        .supporting-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 680px) {
+        .supporting-grid,
+        .workshop-feature,
+        .course-overview {
+          grid-template-columns: 1fr;
+        }
+        .workshop-feature {
+          gap: 1rem;
+        }
+        .course-overview {
+          gap: 0.35rem;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        .hero-actions {
+          display: none;
+        }
+        .evidence-image {
+          break-inside: avoid;
+        }
+      }
+
+      .examples {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        align-items: stretch;
+      }
+      .examples .card {
+        border-top: 3px solid var(--accent);
+      }
+      .examples h3 {
+        font-size: 1.35rem;
+      }
+      .examples .source-links {
+        margin-top: auto;
+        padding-top: 8px;
+        font-size: 0.88rem;
+      }
+      .source-links a {
+        display: block;
+        margin: 4px 0;
+      }
+      .role {
+        font-weight: 650;
+        font-size: 0.9rem;
+      }
+      .sequence {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+        margin: 12px 0 18px;
+      }
+      .sequence div {
+        background: var(--soft);
+        border-top: 2px solid var(--accent);
+        padding: 12px;
+        font-size: 0.87rem;
+      }
+      .sequence strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+      .detail {
+        border: 1px solid var(--line);
+        background: white;
+        border-radius: 6px;
+        margin: 10px 0;
+      }
+      .detail summary {
+        cursor: pointer;
+        color: var(--accent);
+        font-weight: 650;
+        padding: 14px 18px;
+      }
+      .detail[open] summary {
+        border-bottom: 1px solid var(--line);
+      }
+      .detail-content {
+        padding: 18px;
+      }
+      .detail-content p:last-child {
+        margin-bottom: 0;
+      }
+      .timeline {
+        display: grid;
+        grid-template-columns: 72px minmax(0, 1fr);
+        gap: 10px 14px;
+        margin: 0;
+      }
+      .timeline dt {
+        font-weight: 700;
+        color: var(--accent);
+      }
+      .timeline dd {
+        margin: 0;
+      }
+      .note {
+        border-left: 3px solid var(--accent);
+        padding: 12px 16px;
+        background: var(--soft);
+        margin-top: 16px;
+      }
+      .case-return {
+        margin-top: 18px;
+      }
+      @media (max-width: 900px) {
+        .examples {
+          grid-template-columns: 1fr;
+        }
+        .examples .card {
+          padding: 20px;
+        }
+        .sequence {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 680px) {
+        .examples .card,
+        .detail-content {
+          padding: 15px;
+        }
+        .timeline {
+          grid-template-columns: 52px minmax(0, 1fr);
+        }
+        .sequence {
+          gap: 7px;
+        }
+        .sequence div {
+          padding: 9px;
+        }
+      }
+      @media print {
+        .examples {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        .detail {
+          break-inside: avoid;
+        }
+        .examples .card {
+          padding: 10px;
+        }
+      }
+
+      .stats.archive-stats {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      .archive-stats .stat strong {
+        font-size: clamp(1.35rem, 3vw, 2rem);
+      }
+      .archive-stats .stat span {
+        display: block;
+      }
+      .example-links {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin: 18px 0 0;
+      }
+      .example-links .case-link {
+        margin: 0;
+      }
+      .source-links {
+        overflow-wrap: anywhere;
+      }
+      .detail-content li {
+        margin: 5px 0;
+      }
+      .sequence {
+        margin-bottom: 8px;
+      }
+      .examples .card {
+        min-height: 0;
+      }
+      .source-note {
+        margin-top: 12px;
+      }
+      @media (max-width: 680px) {
+        .stats.archive-stats {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .archive-stats .stat {
+          padding: 12px;
+        }
+        .example-links {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+
+      /* Case study layout, using the homepage design system. */
+      .examples {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .examples h3 {
+        font-size: 1.18rem;
+        line-height: 1.25;
+      }
+      .archive-stats .stat strong {
+        font-size: 1.6rem;
+      }
+      .sequence div {
+        background: white;
+        font-size: 0.83rem;
+      }
+      .sequence strong {
+        color: var(--accent);
+      }
+      .detail {
+        border-color: var(--line);
+      }
+      .example-links {
+        margin: 1.2rem 0;
+        gap: 0.55rem 1.25rem;
+      }
+      .example-links .case-link + .case-link {
+        color: var(--accent);
+        background: white;
+        border: 1px solid var(--accent);
+      }
+      .example-links .case-link + .case-link:hover {
+        background: var(--soft);
+      }
+      @media (max-width: 900px) {
+        .examples {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 680px) {
+        .archive-stats .stat strong {
+          font-size: 1.22rem;
+        }
+        .example-links {
+          gap: 0.55rem;
+        }
+      }
+      @media print {
+        .examples {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        .example-links .case-link + .case-link {
+          border: 0;
+          color: var(--ink);
+        }
+      }
+
+      .evidence-gallery {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        margin: 16px 0;
+      }
+      .evidence-gallery .card {
+        padding: 16px;
+        gap: 4px;
+      }
+      .evidence-gallery .card h3 {
+        margin-bottom: 5px;
+      }
+      .evidence-gallery figure {
+        margin: 0 0 8px;
+        width: 100%;
+      }
+      .evidence-gallery figure[hidden] {
+        display: none;
+      }
+      .evidence-gallery img {
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+        display: block;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: var(--soft);
+      }
+      .evidence-gallery figcaption {
+        font-size: 0.79rem;
+        color: var(--muted);
+        margin: 5px 0 0;
+      }
+      .evidence-gallery a {
+        margin-top: auto;
+      }
+      .stat span {
+        display: block;
+      }
+      .grid .card {
+        min-width: 0;
+      }
+      .card a,
+      .detail-content a {
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 680px) {
+        .evidence-gallery {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* Long specialist titles must wrap on narrow screens. */
+      h1,
+      h2,
+      h3 {
+        overflow-wrap: anywhere;
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      /* Inline evidence: each image sits beside its related case-study content. */
+      .case-image {
+        margin: 0 0 14px;
+        width: 100%;
+      }
+      .case-image img {
+        max-height: 245px;
+        object-fit: contain;
+      }
+      .case-image-pair {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        width: 100%;
+      }
+      .case-image-pair .case-image img {
+        height: 190px;
+        object-fit: contain;
+      }
+      .case-image-pair figcaption {
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 480px) {
+        .case-image-pair {
+          grid-template-columns: 1fr;
+        }
+        .case-image-pair .case-image img {
+          height: auto;
+        }
+      }
+
+      /* International educational outreach */
+      .outreach-examples {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .outreach-examples .card {
+        padding: 16px;
+      }
+      .outreach-examples .card a {
+        margin-top: auto;
+      }
+      #outreach .timeline dd {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 800px) {
+        .outreach-examples {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+<link href="../interview.css" rel="stylesheet"/></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div>
+<strong>LEE INGLETON</strong><br/><small>Learning design &amp; digital learning</small>
+</div>
+<a href="../../index.html#hernoise">← Back to portfolio</a>
+</header>
+<nav aria-label="Case study navigation">
+<a href="#overview">Overview</a><a href="#contribution">My contribution</a><a href="#ma-teaching">MA teaching</a><a href="#outreach">International outreach</a><a href="#programmes">Research programmes</a><a href="#transfer">Transferable practice</a><a href="#details">Further evidence</a>
+</nav>
+<main id="main">
+<section class="hero" id="overview">
+<p class="kicker">
+          Case study 04 / Knowledge architecture and digital resources
+        </p>
+<h1>Her Noise Archive and SGFA</h1>
+<p class="meta">
+          University of the Arts London · CRiSAP · Electra · 2010–present<br/>Archival
+          cataloguing, educational interpretation and digital resource
+          development
+        </p>
+<p class="lead">
+          Making specialist knowledge accessible through archival cataloguing,
+          digital resources, creative mentoring and international research
+          programmes.
+        </p>
+<div class="stats archive-stats">
+<div class="stat">
+<strong>15 m</strong><span>Linear metres of archival holdings</span>
+</div>
+<div class="stat">
+<strong>863 GB</strong><span>Digital archival holdings</span>
+</div>
+<div class="stat">
+<strong>99,000+</strong><span>Website page views</span>
+</div>
+<div class="stat">
+<strong>45,000+</strong><span>Website visitors</span>
+</div>
+</div>
+<p class="small source-note">
+          Collection extent: UAL catalogue, HN. Website reach: historical
+          analytics recorded by July 2026; not measured learning outcomes.
+        </p>
+<div class="example-links">
+<a class="case-link" href="https://hernoise.org/" rel="noopener noreferrer" target="_blank">Explore the live website ↗</a><a class="case-link" href="https://archives.arts.ac.uk/Calmview/Record.aspx?id=HN&amp;src=Catalog" rel="noopener noreferrer" target="_blank">Explore the UAL catalogue ↗</a>
+</div>
+</section>
+<section id="contribution">
+<p class="kicker">01 / My contribution</p>
+<h2>From specialist knowledge to usable resources</h2>
+<div class="grid examples">
+<article class="card">
+<p class="kicker">Knowledge organisation</p>
+<h3>Cataloguing and editorial development</h3>
+<figure class="evidence-image case-image">
+<img alt="Selected physical materials from the Her Noise Archive" decoding="async" src="images/archive-materials.jpg"/>
+<figcaption>
+                Collection documentation · UAL Archives and Special Collections
+                ·
+                <a href="https://www.arts.ac.uk/students/library-services/special-collections-and-archives/stories/the-lasting-legacy-of-her-noise" rel="noopener noreferrer" target="_blank">Original documentation ↗</a>
+</figcaption>
+</figure>
+<p>
+              Researched provenance, classified materials and authored
+              hierarchical archival descriptions, connecting records to their
+              wider context. UAL independently credits my authorship.
+            </p>
+<details class="portfolio-expand"><summary>Transferable capabilities</summary><div class="portfolio-expand-body"><div class="tags">
+<span class="tag">Metadata</span><span class="tag">Taxonomy</span><span class="tag">Editorial accuracy</span>
+</div></div></details>
+<div class="source-links">
+<a href="https://www.arts.ac.uk/students/library-services/special-collections-and-archives/stories/her-noise-archive-catalogue-now-online" rel="noopener noreferrer" target="_blank">UAL authorship acknowledgement ↗</a><a href="https://archives.arts.ac.uk/CalmView/TreeBrowse.aspx?src=CalmView.Catalog&amp;field=RefNo&amp;key=HN" rel="noopener noreferrer" target="_blank">Browse the collection hierarchy ↗</a>
+</div>
+</article>
+<article class="card">
+<p class="kicker">Digital publishing</p>
+<h3>hernoise.org</h3>
+<figure class="evidence-image case-image">
+<img alt="Her Noise website homepage showing archive navigation" decoding="async" src="images/hernoise-website.png"/>
+<figcaption>
+                Website and resource navigation · Her Noise Archive ·
+                <a href="https://hernoise.org/" rel="noopener noreferrer" target="_blank">Original documentation ↗</a>
+</figcaption>
+</figure>
+<p>
+              Developed and maintain the public-facing WordPress resource,
+              including a 2023 rebuild. Organised multimedia resources,
+              navigation and contextual content, applying accessibility
+              principles and using analytics to inform ongoing development.
+            </p>
+<details class="portfolio-expand"><summary>Transferable capabilities</summary><div class="portfolio-expand-body"><div class="tags">
+<span class="tag">Information architecture</span><span class="tag">Multimedia</span><span class="tag">Content lifecycle</span>
+</div></div></details>
+<div class="source-links">
+<a href="https://hernoise.org/" rel="noopener noreferrer" target="_blank">Live WordPress resource ↗</a><a href="https://hernoise.org/accessibility-statement/" rel="noopener noreferrer" target="_blank">Accessibility statement and design credit ↗</a>
+</div>
+</article>
+<article class="card">
+<p class="kicker">Educational interpretation</p>
+<h3>Learning with the archive</h3>
+<figure class="evidence-image case-image">
+<img alt="Documentary image associated with Ego Ahaiwe Sowinski’s guest curator project" decoding="async" src="images/ego-guest-curator.png"/>
+<figcaption>
+                Original audio work and reflection · Ego Ahaiwe Sowinski; images
+                credited on source page ·
+                <a href="https://hernoise.org/guest-curator-ego-ahaiwe-sowinski/" rel="noopener noreferrer" target="_blank">Original documentation ↗</a>
+</figcaption>
+</figure>
+<p>
+              Her Noise Archive educator on the MA Sound Arts programme at LCC
+              (2012–2016), supporting archive-based research and creative
+              practice. I also supported guest curators: in a published 2015
+              reflection, Ego Ahaiwe Sowinski describes my individual guidance
+              and training in Pro Tools.
+            </p>
+<details class="portfolio-expand"><summary>Transferable capabilities</summary><div class="portfolio-expand-body"><div class="tags">
+<span class="tag">Technical training</span><span class="tag">Independent enquiry</span><span class="tag">Specialist collaboration</span>
+</div></div></details>
+<div class="source-links">
+<a href="https://hernoise.org/guest-curator-ego-ahaiwe-sowinski/" rel="noopener noreferrer" target="_blank">Guest curator's learning account ↗</a><a href="https://hernoise.org/category/guest-curators/" rel="noopener noreferrer" target="_blank">Guest curator resources ↗</a>
+</div>
+</article>
+</div>
+<article aria-labelledby="ma-teaching-heading" class="card featured" id="ma-teaching" style="margin-top: 18px">
+<!-- MA teaching resource -->
+<p class="kicker">Teaching evidence / MA Sound Arts</p>
+<h3 id="ma-teaching-heading">Her Noise Archive educator</h3>
+<p class="meta">
+            London College of Communication · University of the Arts London ·
+            2012–2016
+          </p>
+<div class="course-overview">
+<div>
+<p>
+                As the Her Noise Archive educator on the MA, I developed
+                teaching resources that connected archival research, critical
+                enquiry and students’ own creative practice.
+              </p>
+<p>
+<strong>Example lesson: Her Noise Archive, 29 January 2015.</strong>
+                The original HTML teaching resource introduces the archive
+                through photographs, exhibition histories, catalogue structures,
+                audiovisual examples and further research resources.
+              </p>
+<div class="tags">
+<span class="tag">Postgraduate teaching</span><span class="tag">Inquiry-based learning</span><span class="tag">Multimedia resources</span><span class="tag">Research-led learning</span>
+</div>
+<a class="case-link" href="HerNoiseArchive.html" rel="noopener noreferrer" target="_blank">Open original MA teaching resource (2015) ↗</a>
+<p class="small last">
+                Historical teaching material; opens in a new tab. Some original
+                external links and video sources may no longer be available.
+              </p>
+</div>
+<details class="portfolio-expand"><summary>Original MA learner prompts</summary><div class="portfolio-expand-body"><div class="qa-exercise" style="margin-top: 0">
+<p class="kicker">Original learner prompts</p>
+<p><strong>Connecting research and practice</strong></p>
+<ul>
+<li>What is your practice?</li>
+<li>
+                  What area of research do you hope to define and analyse during
+                  your Sound Arts MA?
+                </li>
+<li>
+                  What will be your area of research in the Her Noise Archive?
+                </li>
+<li>
+                  How will your research and practice be combined for this
+                  project?
+                </li>
+</ul>
+<p class="small last">
+                From the 29 January 2015 teaching resource.
+              </p>
+</div></div></details>
+</div>
+<figure class="evidence-image case-image" style="margin-top: 16px">
+<img alt="Original artist-image banner from the 2015 Her Noise Archive MA teaching resource" decoding="async" loading="lazy" src="images/hna-ma/artists01.jpg"/>
+<figcaption>
+              Original banner from the MA teaching resource, 2015.
+            </figcaption>
+</figure>
+<p class="last">
+<strong>Transferable practice:</strong> framing open-ended research
+            questions, contextualising specialist knowledge, curating multimedia
+            learning resources and supporting independent enquiry.
+          </p>
+</article>
+<p class="portfolio-takeaway"><strong>International knowledge exchange:</strong> nine selected presentations across five countries, connecting archive research, teaching and peer-reviewed publishing.</p><details class="portfolio-expand" id="outreach-evidence"><summary>International educational outreach and related publications (nine engagements, 2011–2016)</summary><div class="portfolio-expand-body"><article aria-labelledby="outreach-heading" class="card featured" id="outreach" style="margin-top: 18px">
+<!-- International outreach resource -->
+<p class="kicker">Educational outreach / 2011–2016</p>
+<h3 id="outreach-heading">International knowledge exchange</h3>
+<p>
+            Alongside my postgraduate teaching at LCC, I developed and delivered
+            archive-based lectures and specialist research presentations for
+            universities, museums, research networks and cultural organisations
+            internationally. I adapted specialist knowledge for academic,
+            practitioner and public audiences.
+          </p>
+<div class="metrics">
+<div><strong>9</strong>Selected engagements</div>
+<div><strong>5</strong>Countries</div>
+<div><strong>2011–16</strong>Period</div>
+</div>
+<div class="grid outreach-examples" style="width: 100%; margin-top: 4px">
+<div class="card">
+<p class="kicker">Athens · 2015</p>
+<h3>Feminist Composition as Social Event</h3>
+<p class="small">Sound Acts · KET</p>
+<figure class="evidence-image" style="margin-top: 12px;">
+<img alt="Feminist Composition as Social Event, Sound Acts, Athens, 2015" decoding="async" loading="lazy" src="images/social-comp.jpg" style="max-width: 450px; height: auto;"/>
+</figure>
+<p>
+    Archive-based analysis of Emma Hedditch’s installation,
+    connecting creative practice and the development of the archive.
+  </p>
+<a href="https://www.soundacts.com/holly-ingleton.html" rel="noopener noreferrer" target="_blank">Programme documentation ↗</a>
+</div>
+<div class="card">
+<p class="kicker">Swansea · 2014</p>
+<h3>Travels Through the Her Noise Archive</h3>
+<p class="small">Artes Mundi</p>
+<figure class="evidence-image" style="margin-top: 12px;">
+<img alt="Documentation associated with Travels Through the Her Noise Archive, Artes Mundi" decoding="async" loading="lazy" src="images/h-ingleton-hna-artes-mundai.jpg" style="max-width: 450px; height: auto;"/>
+</figure>
+<p>
+                Public presentation introducing specialist archival research to
+                a cultural audience.
+              </p>
+<a href="https://www.mixcloud.com/Artes_Mundi/holly-ingleton/" rel="noopener noreferrer" target="_blank">Listen to the presentation ↗</a>
+</div>
+<div class="card">
+<p class="kicker">Bristol · 2012</p>
+<h3>Temporal Drag of Reverse Karaoke</h3>
+<p class="small">Extreme Rituals · Arnolfini</p>
+<figure class="evidence-image" style="margin-top: 12px;">
+<img alt="Reverse Karaoke installation, archival image used in the teaching resource" decoding="async" loading="lazy" src="images/hna-ma/reverse2.jpg" style="max-width: 450px; height: auto;"/>
+</figure>
+<p>
+                Practice-based research into the Automatic Music Tent within a
+                public cultural programme.
+              </p>
+<a href="https://sound-art-text.com/post/35051641315/extreme-rituals-a-schimpfluch-carnival" rel="noopener noreferrer" target="_blank">Programme reference ↗</a>
+</div>
+</div>
+<div style="width: 100%; margin-top: 12px">
+<details class="detail">
+<summary>View all nine selected engagements (2011–2016)</summary>
+<div class="detail-content">
+<dl class="timeline">
+<dt>2016</dt>
+<dd>
+<strong>Aurality</strong><br/><span class="small">Royal Central School of Speech and Drama · London,
+                      UK</span>
+</dd>
+<dt>2016</dt>
+<dd>
+<strong>Memory &amp; Perception</strong><br/><span class="small">Keynote panel presentation · TECHNE · London, UK</span>
+</dd>
+<dt>2015</dt>
+<dd>
+<strong>Feminist Composition as Social Event</strong>
+<br/>
+<span class="small">
+                      Sound Acts · KET · Athens, Greece
+                    </span>
+</dd>
+<dt>2014</dt>
+<dd>
+<strong>Travels Through the Her Noise Archive</strong><br/><span class="small">Artes Mundi · Swansea, UK</span>
+</dd>
+<dt>2013</dt>
+<dd>
+<strong>Intimate Publics in the Her Noise Archive</strong><br/><span class="small">Feminist Theory and Music Conference · New York,
+                      USA</span>
+</dd>
+<dt>2013</dt>
+<dd>
+<strong>Paradoxical Publics</strong><br/><span class="small">Vocal Folds: Her Noise Symposium · Museum of Contemporary
+                      Art · Oslo, Norway</span>
+</dd>
+<dt>2012</dt>
+<dd>
+<strong>Temporal Drag of Reverse Karaoke: Automatic Music
+                      Tent</strong><br/><span class="small">Extreme Rituals · Arnolfini · Bristol, UK</span>
+</dd>
+<dt>2012</dt>
+<dd>
+<strong>Temporal Crossings: Reverse Karaoke: Automatic Music
+                      Tent</strong><br/><span class="small">Supersonic Music Festival · Birmingham, UK</span>
+</dd>
+<dt>2011</dt>
+<dd>
+<strong>The Her Noise Archive: Transatlantic Dialogues in the
+                      21st Century</strong><br/><span class="small">Women and the Arts: Dialogues in Female Creativity in the
+                      U.S. and Beyond · University of Lisbon · Portugal</span>
+</dd>
+</dl>
+<p class="small" style="margin-top: 14px">
+                  Selected from my academic and research CV. These engagements
+                  include lectures, research presentations, keynote panels and
+                  practice-based contributions; they are not all formal taught
+                  courses.
+                </p>
+</div>
+</details>
+<details class="detail">
+<summary>
+                From research presentations to peer-reviewed publications
+              </summary>
+<div class="detail-content">
+<p>
+                  Research themes explored in these engagements also informed
+                  subsequent scholarly publications, demonstrating sustained
+                  research, specialist writing and editorial development.
+                </p>
+<ul>
+<li>
+<a href="https://doi.org/10.1353/wam.2016.0004" rel="noopener noreferrer" target="_blank">Sounding Out Parameters of Intimate Publics</a>
+                    (2016) ·
+                    <em>Women and Music: A Journal of Gender and Culture</em>,
+                    20, 77–87.
+                  </li>
+<li>
+<a href="https://doi.org/10.1080/07494467.2016.1176768" rel="noopener noreferrer" target="_blank">Recalibrating Fundamentals of Discipline and Desire
+                      through the Automatic Music Tent</a>
+                    (2016) · <em>Contemporary Music Review</em>, 35(1), 71–84.
+                  </li>
+<li>
+<em>Composing Paradoxes: Feminist Process in Sound Arts and
+                      Experimental Musics</em>
+                    (2015) · Doctoral thesis, City University London.
+                  </li>
+</ul>
+</div>
+</details>
+</div>
+<p class="last">
+<strong>Transferable practice:</strong> audience adaptation,
+            specialist knowledge transfer, research-led content development and
+            communicating complex subject matter in different learning contexts.
+          </p>
+</article></div></details>
+</section>
+<section id="programmes">
+<p class="kicker">02 / Learning beyond the classroom</p>
+<h2>Public programmes and international knowledge exchange</h2>
+<div class="grid">
+<article class="card featured">
+<p class="kicker">Tate Modern · 3–5 May 2012</p>
+<h3>Her Noise: Feminisms and the Sonic</h3>
+<figure class="evidence-image case-image">
+<img alt="Documentation of the Her Noise 2012 programme" decoding="async" src="images/tate-symposium.png"/>
+<figcaption>
+                Public programme and recordings · CRiSAP, Electra and Tate ·
+                <a href="https://hernoise.org/her-noise-feminisms-the-sonic/" rel="noopener noreferrer" target="_blank">Original documentation ↗</a>
+</figcaption>
+</figure>
+<p>
+              Co-curated the programme in collaboration with CRiSAP, Electra and
+              Tate, marking the archive’s donation. The three-day programme
+              brought together specialist talks, performances, screenings and a
+              public symposium. I also performed in the specially convened
+              Pauline Oliveros ensemble.
+            </p>
+<div class="tags">
+<span class="tag">Public learning</span><span class="tag">Multimodal programming</span><span class="tag">Specialist collaboration</span>
+</div>
+<a class="case-link" href="https://hernoise.org/her-noise-feminisms-the-sonic/" rel="noopener noreferrer" target="_blank">Programme and recordings ↗</a>
+</article>
+<article class="card featured">
+<p class="kicker">SGFA · London and Tokyo · 2012–2019</p>
+<h3>Sound::Gender::Feminism::Activism</h3>
+<div class="case-image-pair">
+<figure class="evidence-image case-image">
+<img alt="Cover of the 2016 SGFA publication" decoding="async" src="images/sgfa-zine.jpg"/>
+<figcaption>
+                  Publication by Cathy Lane, Angus Carlyle and Holly Ingleton ·
+                  UAL Research Online ·
+                  <a href="https://ualresearchonline.arts.ac.uk/id/eprint/11501/" rel="noopener noreferrer" target="_blank">Original documentation ↗</a>
+</figcaption>
+</figure>
+<figure class="evidence-image case-image">
+<img alt="Documentary image from SGFA Tokyo 2019" decoding="async" src="images/sgfa-tokyo.png"/>
+<figcaption>
+                  Institutional conference report · UAL ·
+                  <a href="https://www.arts.ac.uk/colleges/london-college-of-communication/stories/sound-arts-research-centre-holds-major-tokyo-conference-on-sound-and-gender" rel="noopener noreferrer" target="_blank">Original documentation ↗</a>
+</figcaption>
+</figure>
+</div>
+<p>
+              Co-founded the network with Cathy Lane and Angus Carlyle.
+              Co-programmed research events, coordinated contributors,
+              contributed to peer review, and co-authored and edited the
+              128-page SGFA zine (2016). In Tokyo in 2019, I contributed a
+              specialist presentation and programme collaboration.
+            </p>
+<div class="metrics">
+<div><strong>4</strong>Research events</div>
+<div><strong>128</strong>Publication pages</div>
+<div><strong>167</strong>Tokyo participants</div>
+</div>
+<p class="small">
+              167 practitioners and researchers is UAL’s event-wide figure, not
+              an individual teaching cohort.
+            </p>
+<a class="case-link" href="https://ualresearchonline.arts.ac.uk/id/eprint/11501/" rel="noopener noreferrer" target="_blank">Open SGFA publication ↗</a>
+<p class="small" style="margin-top:10px"><a href="#tokyo-detail">Tokyo programme and specialist presentation →</a></p></article>
+</div>
+<div aria-label="SGFA programme chronology" class="sequence">
+<div><strong>2012</strong>London research event</div>
+<div><strong>2014</strong>Second London event</div>
+<div><strong>2016</strong>White Noise and zine</div>
+<div><strong>2019</strong>Tokyo collaboration</div>
+</div>
+</section>
+<section id="transfer">
+<p class="kicker">03 / Transferable practice</p>
+<h2>Building structured, maintainable knowledge</h2>
+<div aria-label="Knowledge resource development process" class="sequence">
+<div><strong>Research</strong>Understand sources and context.</div>
+<div><strong>Structure</strong>Classify, describe and connect.</div>
+<div><strong>Publish</strong>Design usable digital resources.</div>
+<div><strong>Maintain</strong>Review, improve and extend.</div>
+</div>
+<p>
+          This experience transfers directly to professional learning resource
+          development: coherent content structures, reliable terminology,
+          discoverable supporting materials, specialist collaboration and
+          long-term editorial stewardship.
+        </p>
+</section>
+<section id="details">
+<p class="kicker">Supporting evidence</p>
+<h2>Further detail</h2>
+<details class="detail">
+<summary>Archival classification and metadata</summary>
+<div class="detail-content">
+<p>
+              Archival descriptions distinguish the collection (fonds), series,
+              sub-series and individual records. This preserves relationships
+              and provenance while supporting discovery. The hierarchy is an
+              archival structure, not a curriculum.
+            </p>
+<div aria-label="Illustrative archive hierarchy" class="sequence">
+<div><strong>Fonds</strong>Whole collection</div>
+<div><strong>Series</strong>Related records</div>
+<div><strong>Sub-series</strong>More specific groupings</div>
+<div><strong>Item</strong>Individual record</div>
+</div>
+<p>
+<a href="https://archives.arts.ac.uk/CalmView/TreeBrowse.aspx?src=CalmView.Catalog&amp;field=RefNo&amp;key=HN" rel="noopener noreferrer" target="_blank">Original UAL catalogue tree ↗</a>
+</p>
+</div>
+</details>
+<details class="detail">
+<summary>
+            Public website: content architecture and accessibility
+          </summary>
+<div class="detail-content">
+<p>
+              hernoise.org provides selected material and contextual resources
+              rather than duplicating the entire institutional archive. Its
+              navigation connects the overview, archive content, guest curators,
+              events and responses. The accessibility statement documents my
+              design and maintenance role and the site's approach to
+              accessibility; it is not a claim of full independently certified
+              compliance.
+            </p>
+<p>The historical website figures in the overview indicate resource reach, not course completion or learning gains.</p>
+<p>
+<a href="https://hernoise.org/overview/her-noise-introduction/" rel="noopener noreferrer" target="_blank">Project context and acknowledgements ↗</a>
+</p>
+</div>
+</details>
+<details class="detail">
+<summary>
+            Creative learning, technical guidance and educational outputs
+          </summary>
+<div class="detail-content">
+<p>
+              Guest curators use the archive as a starting point for new
+              creative enquiries. In
+              <em>Consolidate, Save, Migrate: My Sonic Bio</em>, Ego Ahaiwe
+              Sowinski describes developing an interview-based audio work with
+              my support, including learning Pro Tools fundamentals. This is a
+              concrete example of individualised technical learning and creative
+              application.
+            </p>
+<p>
+<a href="https://hernoise.org/guest-curator-ego-ahaiwe-sowinski/" rel="noopener noreferrer" target="_blank">Read the guest curator's account and hear the published work
+                ↗</a>
+</p>
+</div>
+</details>
+<details class="detail">
+<summary>Sources, attribution and scope</summary>
+<div class="detail-content">
+<p>
+              Her Noise originated with Lina Džuverović and Anne Hilde Neset,
+              with contributions from Emma Hedditch and Irene Revell. The
+              original exhibition took place in 2005. My contribution began with
+              cataloguing in 2010, in collaboration with Cathy Lane (CRiSAP) and
+              Irene Revell (Electra), followed by digital resource development,
+              educational interpretation and ongoing website stewardship.
+            </p>
+<p>
+              Institutional collection size and authorship are documented by
+              UAL; the rebuild date and historical website analytics are drawn
+              from my professional records. This portfolio links to original
+              public resources rather than reproducing third-party archive
+              materials.
+            </p>
+<p>
+              Earlier records may credit my work under a previous professional
+              name.
+            </p>
+<p>
+<a href="https://www.arts.ac.uk/students/library-services/special-collections-and-archives/stories/her-noise-archive-catalogue-now-online" rel="noopener noreferrer" target="_blank">UAL catalogue announcement ↗</a>
+              ·
+              <a href="https://hernoise.org/overview/her-noise-introduction/" rel="noopener noreferrer" target="_blank">Her Noise introduction ↗</a>
+</p>
+</div>
+</details>
+<details class="detail">
+<summary>Public programmes and editorial collaboration</summary>
+<div class="detail-content">
+<p>
+              SGFA extended the discussion begun at Tate Modern into a
+              peer-reviewed international research network. My programme and
+              editorial work supported contributions from researchers and
+              practitioners across disciplines. The institutional repository
+              credits Cathy Lane, Angus Carlyle and me as creators of the 2016
+              zine.
+            </p>
+<p>
+<a href="https://hernoise.org/events-responses/sgfa-2012/" rel="noopener noreferrer" target="_blank">2012 research event ↗</a>
+              ·
+              <a href="https://hernoise.org/events-responses/sgfa2014/" rel="noopener noreferrer" target="_blank">2014 event ↗</a>
+              ·
+              <a href="https://hernoise.org/events-responses/sgfa-2016/" rel="noopener noreferrer" target="_blank">2016 event ↗</a>
+              ·
+              <a href="https://www.arts.ac.uk/colleges/london-college-of-communication/stories/sound-arts-research-centre-holds-major-tokyo-conference-on-sound-and-gender" rel="noopener noreferrer" target="_blank">UAL Tokyo conference report ↗</a>
+              ·
+              <a href="https://vimeo.com/412472466" rel="noopener noreferrer" target="_blank">The Protocol is Political ↗</a>
+</p>
+<p>
+              Event formats and totals describe collective programme outcomes.
+              My role is distinct from overall institutional responsibility.
+            </p>
+</div>
+</details>
+<details class="detail" id="tokyo-detail"><summary>Tokyo: interdisciplinary research and programme collaboration</summary><div class="detail-content">
+<p>Sound::Gender::Feminism::Activism (SGFA) Tokyo was a collaboration between CRiSAP at UAL and the Graduate School of Global Arts at Tokyo University of the Arts. My contribution included a specialist presentation, performance programming with Syma Tariq and participation in the roundtable <em>Towards a Safer Space</em>.</p>
+<p>This is evidence of expert knowledge transfer and collaborative programme development, rather than a claim that the presentation was a formal instructional workshop.</p>
+<p><a href="https://ga.geidai.ac.jp/en/2019/09/13/sgfa/" rel="noopener noreferrer" target="_blank">Tokyo University of the Arts event record ↗</a> · <a href="https://ualresearchonline.arts.ac.uk/id/eprint/18413/" rel="noopener noreferrer" target="_blank">UAL programme archive ↗</a></p>
+<article class="card">
+<p class="kicker">2019 / Specialist knowledge transfer</p>
+<h3>The Protocol is Political</h3>
+<p class="meta">SGFA · Chinretsukan Gallery<br/>Tokyo University of the Arts · 4–5 October 2019</p>
+<p class="role">Presenter and programme collaborator</p>
+<p>Presented research linking audio-technical protocols, composition and cultural theory. Co-programmed performances with Syma Tariq and contributed to interdisciplinary knowledge exchange.</p>
+<div class="tags"><span class="tag">Technical communication</span><span class="tag">Expert collaboration</span><span class="tag">Programme design</span></div>
+<div class="source-links"><a href="https://vimeo.com/412472466" rel="noopener noreferrer" target="_blank">Recorded presentation ↗</a><a href="https://ualresearchonline.arts.ac.uk/id/eprint/18413/" rel="noopener noreferrer" target="_blank">Official programme archive ↗</a></div>
+</article></div></details><p class="case-return">
+<a href="../../index.html#hernoise">← Return to learning design portfolio</a>
+</p>
+</section>
+</main>
+<footer>
+      Lee Ingleton · Learning design portfolio · Her Noise Archive
+    </footer>
+<script defer="" src="../interview.js"></script></body>
+</html>

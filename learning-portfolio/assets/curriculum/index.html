@@ -1,0 +1,1379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <title>
+      UAL Curriculum and Assessment | Lee Ingleton — Learning Design Portfolio
+    </title>
+    <link rel="stylesheet" href="../portfolio.css" />
+    <style>
+      .curr-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        margin: 16px 0;
+        align-items: stretch;
+      }
+      .curr-grid > * {
+        min-width: 0;
+      }
+      .curr-grid figure {
+        margin: 0 0 12px;
+        width: 100%;
+      }
+      .curr-grid img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid #cdd8e9;
+        border-radius: 5px;
+        background: white;
+      }
+      .curr-grid figcaption {
+        font-size: 0.82rem;
+        color: #43566b;
+        margin-top: 6px;
+      }
+      .curr-grid .card {
+        border-top: 3px solid #214f9a;
+        min-width: 0;
+      }
+      .curr-grid h3 {
+        overflow-wrap: anywhere;
+      }
+      .curr-flow {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        list-style: none;
+        padding: 0;
+        margin: 20px 0;
+        counter-reset: stage;
+      }
+      .curr-flow li {
+        background: white;
+        border: 1px solid #cdd8e9;
+        border-top: 3px solid #214f9a;
+        border-radius: 5px;
+        padding: 14px;
+        min-width: 0;
+        counter-increment: stage;
+      }
+      .curr-flow li:before {
+        content: counter(stage, decimal-leading-zero);
+        display: block;
+        color: #214f9a;
+        font-weight: 750;
+        font-size: 0.8rem;
+        margin-bottom: 6px;
+      }
+      .curr-flow strong {
+        display: block;
+        margin-bottom: 5px;
+      }
+      .curr-flow .checkpoint {
+        background: #e8effb;
+      }
+      .curr-support {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin: 16px 0 0;
+        width: 100%;
+      }
+      .curr-support div {
+        padding: 12px;
+        background: #e8effb;
+        border-top: 2px solid #214f9a;
+      }
+      .curr-support strong {
+        display: block;
+        font-size: 1.4rem;
+      }
+      .curr-quiz {
+        margin-top: 20px;
+        padding: 20px;
+        background: #e8effb;
+        border-top: 3px solid #214f9a;
+        border-radius: 6px;
+        color: #172a43;
+      }
+      .curr-quiz fieldset {
+        border: 0;
+        padding: 0;
+        margin: 0 0 12px;
+        min-width: 0;
+      }
+      .curr-quiz legend {
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      .curr-quiz label {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 12px;
+        background: white;
+        border: 1px solid #cdd8e9;
+        border-radius: 5px;
+        margin: 7px 0;
+        cursor: pointer;
+      }
+      .curr-quiz input {
+        margin-top: 5px;
+        flex-shrink: 0;
+        accent-color: #214f9a;
+      }
+      .curr-quiz button {
+        font: inherit;
+        font-weight: 650;
+        padding: 9px 14px;
+        border: 1px solid #214f9a;
+        border-radius: 5px;
+        cursor: pointer;
+        background: #214f9a;
+        color: white;
+        margin-right: 8px;
+      }
+      .curr-quiz button[type="reset"] {
+        background: white;
+        color: #214f9a;
+      }
+      .curr-quiz :focus-visible {
+        outline: 3px solid #b66b20;
+        outline-offset: 3px;
+      }
+      .curr-quiz [role="status"] {
+        margin: 12px 0 0;
+        font-weight: 600;
+      }
+      .curr-quote {
+        border-left: 3px solid #214f9a;
+        margin: 6px 0 12px;
+        padding: 12px;
+        background: #f5f7fb;
+        font-size: 0.95rem;
+      }
+      .curr-related {
+        margin-bottom: 20px;
+      }
+      .curr-related a {
+        margin-top: auto;
+      }
+      .curr-extra {
+        margin-top: 16px;
+      }
+      .curr-extra summary {
+        cursor: pointer;
+      }
+      @media (max-width: 760px) {
+        .curr-grid,
+        .curr-flow {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 500px) {
+        .curr-grid,
+        .curr-flow,
+        .curr-support {
+          grid-template-columns: 1fr;
+        }
+        .curr-quiz {
+          padding: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div>
+        <strong>LEE INGLETON</strong><br /><small
+          >Learning design &amp; digital learning</small
+        >
+      </div>
+      <a href="../../index.html#curriculum">← Back to portfolio</a>
+    </header>
+    <nav aria-label="Case study navigation">
+      <a href="#overview">Overview</a><a href="#design">Curriculum design</a
+      ><a href="#technical">Technical learning</a
+      ><a href="#alignment">Assessment</a
+      ><a href="#evidence">Selected evidence</a
+      ><a href="#details">Further detail</a
+      ><a href="#related-evidence">Related evidence</a>
+    </nav>
+    <main id="main">
+      <section id="overview" class="hero">
+        <p class="kicker">Case study 02 / Curriculum and assessment</p>
+        <h1>Designing structured learning at UAL</h1>
+        <p class="meta">
+          London College of Communication · University of the Arts London ·
+          2011–2017<br />Visiting Lecturer (2011–2014) · Associate Lecturer
+          (2014–2017)
+        </p>
+        <p class="lead">
+          Designing and delivering learning that connects theory, technical
+          practice, independent enquiry and professional development across
+          undergraduate and postgraduate education.
+        </p>
+        <div class="stats four">
+          <div class="stat">
+            <strong>6 years</strong><span>University teaching</span>
+          </div>
+          <div class="stat">
+            <strong>2</strong><span>BA modules led and designed</span>
+          </div>
+          <div class="stat">
+            <strong>25–30</strong><span>Typical class size</span>
+          </div>
+          <div class="stat">
+            <strong>FHEA</strong><span>Higher Education Academy, 2016</span>
+          </div>
+        </div>
+        <article
+          class="card"
+          id="teaching-award"
+          aria-labelledby="teaching-award-heading"
+          style="margin-top: 20px; border-top: 3px solid #214f9a"
+        >
+          <div
+            style="
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+              gap: 20px;
+              width: 100%;
+            "
+          >
+            <div style="flex: 1 1 250px; min-width: 0">
+              <p class="kicker">Learner recognition</p>
+              <h2 id="teaching-award-heading">Student-voted teaching award</h2>
+              <p class="meta">
+                Arts SU · London College of Communication · 2016–17
+              </p>
+              <p>
+                Received a student-voted teaching award in recognition of my
+                undergraduate teaching on BA Sound Arts &amp; Design.
+              </p>
+              <p class="small">
+                Recognition from learners complements the curriculum and
+                assessment evidence below.
+              </p>
+            </div>
+            <figure
+              class="evidence-image"
+              style="flex: 1 1 300px; min-width: 0; max-width: 480px; margin: 0"
+            >
+              <img
+                src="images/ual_2016.webp"
+                width="800"
+                height="534"
+                alt="Lee Ingleton holding the teaching award at the UAL awards ceremony, with the winner announcement projected behind."
+                loading="lazy"
+                decoding="async"
+                style="
+                  display: block;
+                  width: 100%;
+                  height: auto;
+                  border: 1px solid #cdd8e9;
+                  border-radius: 6px;
+                "
+              />
+              <figcaption class="small" style="margin-top: 6px">
+                Receiving the Arts SU teaching award at UAL.
+              </figcaption>
+            </figure>
+          </div>
+          <div
+            class="curr-support"
+            aria-label="Learner support responsibilities"
+          >
+            <div><strong>~40</strong> BA2 year tutor cohort, 2015</div>
+            <div>
+              <strong>~5</strong> BA and MA final-year supervisees annually
+            </div>
+          </div>
+          <p style="margin: 14px 0 0">
+            I provided developmental feedback, supported independent research
+            and helped students access university disability and
+            learning-support services.
+          </p>
+        </article>
+      </section>
+      <section id="design">
+        <p class="kicker">01 / Curriculum design and delivery</p>
+        <h2>From learning outcomes to learning experiences</h2>
+        <div class="grid compact-cards">
+          <article class="card">
+            <h3>Curriculum development</h3>
+            <figure
+              class="evidence-image"
+              style="margin: 8px 0 14px; width: 100%"
+            >
+              <img
+                src="../../../assets/images/projects/swdg330-300x300.jpg"
+                alt="Curriculum development project image"
+                loading="lazy"
+                decoding="async"
+                style="
+                  display: block;
+                  width: 100%;
+                  max-width: 300px;
+                  height: auto;
+                  border: 1px solid #cdd8e9;
+                  border-radius: 6px;
+                "
+              />
+            </figure>
+            <p>
+              I led, designed and taught Communication and Perception and Sound
+              Synthesis, coordinated specialist visiting lecturers and developed
+              practical learning activities for varied levels of experience.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Learning resources and support</h3>
+            <p>
+              I created HTML-based lectures combining preparatory reading,
+              listening and class discussion, supported by Moodle course notes.
+              I assessed BA and MA work, supervised students and provided
+              developmental feedback.
+            </p>
+          </article>
+        </div>
+        <article
+          class="card"
+          id="curriculum-funding"
+          aria-labelledby="funding-heading"
+          style="margin-top: 20px; border-top: 3px solid #214f9a"
+        >
+          <p class="kicker">Funded curriculum innovation · 2016</p>
+          <h3 id="funding-heading">
+            Radio SGFAction / Still Waiting Discussion Group
+          </h3>
+          <p class="meta">
+            UAL Curriculum Development Fund · Teaching and Learning Exchange ·
+            BA Sound Arts &amp; Design
+          </p>
+          <p>
+            I identified a gap in curriculum representation, wrote a successful
+            funding proposal and facilitated student-led enquiry into more
+            inclusive learning resources. My proposal brought existing Her Noise
+            and SGFA research into undergraduate learning through collaborative
+            workshops, reading, listening and podcast production.
+          </p>
+          <div class="curr-grid" style="width: 100%; margin: 4px 0 12px">
+            <div class="stat" style="border-top: 2px solid #214f9a">
+              <strong>£4,885.76</strong><span>Proposed project budget</span>
+            </div>
+            <div class="stat" style="border-top: 2px solid #214f9a">
+              <strong>14</strong
+              ><span
+                >Projects funded by UAL in 2016, including Radio SGFAction</span
+              >
+            </div>
+            <div class="stat" style="border-top: 2px solid #214f9a">
+              <strong>3</strong><span>Published student podcasts</span>
+            </div>
+          </div>
+          <div class="grid compact-cards" style="width: 100%">
+            <div>
+              <h3>Designing the intervention</h3>
+              <p>
+                The proposal combined a review of existing curriculum content
+                with learner needs, inclusive resource formats, peer-led
+                discussion and authentic creative outputs. It set explicit
+                evaluation criteria linked to the proposed learning objectives.
+              </p>
+              <a
+                class="evidence-link"
+                href="https://openpractice.org/content/curriculum-development-fund-award-winners-announced/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                >UAL funding announcement · 18 February 2016 ↗</a
+              >
+            </div>
+            <div>
+              <h3>Documented outputs</h3>
+              <p>
+                Still Waiting students developed the S-A-D Boyz visual critique
+                of reading lists, produced three podcasts and presented a
+                performance calling for curriculum change at SGFA 2016. I
+                facilitated their work; the creative outputs belong to the
+                students.
+              </p>
+              <a
+                class="evidence-link"
+                href="https://hernoise.org/events-responses/swdg/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Explore student outputs and reflection ↗</a
+              >
+            </div>
+          </div>
+          <div
+            class="note"
+            style="margin: 16px 0 10px; width: 100%; box-sizing: border-box"
+          >
+            <p class="kicker">Wider academic reach</p>
+            <h3>
+              From a funded learning project to published educational research
+            </h3>
+            <p>
+              The students’ reading-list critique is referenced in the 2018
+              <cite>Changing Mindsets</cite> mid-project report. In 2020, Jess
+              Crilly, Lucy Panesar and Zey Suka-Bill discussed Still Waiting and
+              S-A-D Boyz in their peer-reviewed article on curriculum
+              co-creation.
+            </p>
+            <p>
+              <a
+                href="https://ualcreativemindsets.myblog.arts.ac.uk/files/2018/08/Changing-Mindsets-Mid-project-report-1.pdf#page=52"
+                target="_blank"
+                rel="noopener noreferrer"
+                >2018 report · printed p. 51 ↗</a
+              ><br /><a
+                href="https://files.eric.ed.gov/fulltext/EJ1254505.pdf#page=7"
+                target="_blank"
+                rel="noopener noreferrer"
+                >2020 journal article ·
+                <cite
+                  >Co-constructing a Liberated / Decolonised Arts
+                  Curriculum</cite
+                >
+                ↗</a
+              >
+            </p>
+            <p class="small">
+              Evidence of wider dissemination and scholarly recognition, not
+              proof of institution-wide curriculum change or measured attainment
+              gains.
+            </p>
+          </div>
+          <details
+            class="evidence-details curr-extra"
+            id="funding-design"
+            style="width: 100%; box-sizing: border-box"
+          >
+            <summary>
+              Original proposal: needs analysis, planned learning outcomes,
+              evaluation and budget
+            </summary>
+            <div class="details-content">
+              <h3>Needs analysis and design</h3>
+              <p>
+                The January 2016 proposal identified underrepresentation in
+                reading lists and students’ experiences of exclusion, informed
+                by registration data, existing research and learner feedback. It
+                proposed fortnightly workshops across three terms, linked to
+                specialist visiting-practitioner lectures, with print and
+                electronic resources, shared listening, collaborative reading
+                and peer learning.
+              </p>
+              <h3>Planned outcome-to-evidence alignment</h3>
+              <div class="curr-grid">
+                <div class="card">
+                  <p class="kicker">Critical engagement</p>
+                  <p>Explore diverse sound arts practices.</p>
+                  <p class="small">
+                    <strong>Proposed evidence:</strong> regular podcast outputs.
+                  </p>
+                </div>
+                <div class="card">
+                  <p class="kicker">Information literacy</p>
+                  <p>Locate and evaluate written and audiovisual sources.</p>
+                  <p class="small">
+                    <strong>Proposed evidence:</strong> new course reading
+                    lists.
+                  </p>
+                </div>
+                <div class="card">
+                  <p class="kicker">Communication</p>
+                  <p>Present research and arguments in an academic form.</p>
+                  <p class="small">
+                    <strong>Proposed evidence:</strong> conference
+                    presentations.
+                  </p>
+                </div>
+              </div>
+              <h3>Resource and delivery planning</h3>
+              <p>
+                The itemised proposal allocated £2,885.76 for 54 hours of
+                teaching across three terms, £900 for visiting lecturers, £300
+                for administration, £600 for dissemination and impact
+                evaluation, and £200 for student web editing.
+              </p>
+              <p class="small">
+                Source: original Radio SGFAction Curriculum Development Fund
+                proposal, 8 January 2016, pp. 2–7. £4,885.76 is the requested
+                budget, not independently verified final expenditure or award
+                payment. The public award announcement confirms funding; the
+                Still Waiting page documents the related student-led work. The
+                exact administrative relationship between the proposal title and
+                the later group name is not established by those public records.
+                Proposed reading-list updates, radio broadcasts, peer-review
+                duties and other planned dissemination routes are not asserted
+                as completed.
+              </p>
+            </div>
+          </details>
+          <p style="margin: 14px 0 0">
+            <span class="tag">Needs analysis</span
+            ><span class="tag">Curriculum development</span
+            ><span class="tag">Learner co-creation</span
+            ><span class="tag">Evaluation planning</span
+            ><span class="tag">Resource planning</span>
+          </p>
+          <p class="small" style="margin-bottom: 0">
+            <a href="../inclusive-learning/index.html"
+              >Related evidence: inclusive learning →</a
+            >
+            ·
+            <a
+              href="https://hernoise.org/events-responses/sgfa-2016/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >SGFA 2016 programme ↗</a
+            >
+          </p>
+        </article>
+      </section>
+      <section id="technical">
+        <p class="kicker">Technical learning / Original teaching evidence</p>
+        <h2>Principles of Sound Synthesis</h2>
+        <p class="lead">
+          Connecting scientific concepts, visual representations and practical
+          programming.
+        </p>
+        <p>
+          This 20-slide teaching presentation progresses from sound as vibration
+          and harmonics to synthesis techniques and additive synthesis in
+          Max/MSP. It demonstrates how I organise complex technical knowledge
+          into a teachable sequence.
+        </p>
+        <div class="curr-grid">
+          <article class="card">
+            <p class="kicker">01 / Understand</p>
+            <h3>From pure tones to complex sounds</h3>
+            <figure>
+              <img
+                src="images/synth-complex-wave.png"
+                alt="Graph of a complex waveform formed by adding pure tones of different frequencies and amplitudes"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Original presentation, slide 5.</figcaption>
+            </figure>
+            <p>
+              Introduce sine waves, frequency, amplitude and harmonic content
+              before explaining synthesis.
+            </p>
+          </article>
+          <article class="card">
+            <p class="kicker">02 / Explain</p>
+            <h3>Shape the sound</h3>
+            <figure>
+              <img
+                src="images/synth-adsr.png"
+                alt="Envelope graph: attack rises, decay falls to sustain level, release returns to zero"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Original presentation, slide 11: ADSR.</figcaption>
+            </figure>
+            <p>
+              Use visual models to explain envelope shaping, filtering and the
+              differences between synthesis techniques.
+            </p>
+          </article>
+          <article class="card">
+            <p class="kicker">03 / Apply</p>
+            <h3>Additive synthesis in Max/MSP</h3>
+            <figure>
+              <img
+                src="images/synth-max-additive.png"
+                alt="Max/MSP patch showing four cycle oscillators at 100, 200, 300 and 400 Hz summed and scaled by 0.25 before audio output"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Original presentation, slide 18.</figcaption>
+            </figure>
+            <p>
+              Connect harmonic theory to a visual programming example: combine
+              oscillators and control output amplitude.
+            </p>
+          </article>
+        </div>
+        <p>
+          <span class="tag">Technical instruction</span
+          ><span class="tag">Conceptual scaffolding</span
+          ><span class="tag">Visual learning resources</span
+          ><span class="tag">Practical application</span>
+        </p>
+        <details class="evidence-details curr-extra" id="synthesis-more">
+          <summary>Explore more original synthesis illustrations</summary>
+          <div class="details-content">
+            <div class="curr-grid">
+              <figure>
+                <img
+                  src="images/synth-pure-tone.png"
+                  alt="Sine wave plotted against time"
+                  loading="lazy"
+                />
+                <figcaption>Slide 4 · pure tone</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="images/synth-harmonics.png"
+                  alt="Harmonic spectrum showing amplitude at successive frequencies"
+                  loading="lazy"
+                />
+                <figcaption>Slide 6 · harmonic content</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="images/synth-filter.png"
+                  alt="Frequency spectrum with a filter curve attenuating higher frequencies"
+                  loading="lazy"
+                />
+                <figcaption>Slide 13 · subtractive synthesis</figcaption>
+              </figure>
+            </div>
+            <figure style="max-width: 560px; margin: 0 0 12px">
+              <img
+                src="images/synth-max-partial.png"
+                alt="Max/MSP partial abstraction with fundamental frequency, harmonic ratio, phase and amplitude controls"
+                style="width: 100%; height: auto; border: 1px solid #cdd8e9"
+                loading="lazy"
+              />
+              <figcaption class="small">
+                Slide 19 · contents of the partial abstraction.
+              </figcaption>
+            </figure>
+            <p class="small">
+              Source: <cite>Principles of Sound Synthesis</cite> (synth101.odp),
+              slides 4–19. The deck discusses additive, subtractive, FM and
+              other synthesis methods, and includes references on slide 20. The
+              date and individual image authorship are not established by the
+              visible slides; figures are extracted from the teaching deck, not
+              asserted to be my own original diagrams.
+            </p>
+          </div>
+        </details>
+      </section>
+      <section id="alignment">
+        <p class="kicker">02 / Constructive alignment</p>
+        <h2>Designing towards assessment</h2>
+        <p class="lead">
+          Sound Culture: Perception &amp; Communication 2 · Year 2 / Level 5
+        </p>
+        <ol
+          class="curr-flow"
+          aria-label="Learning outcome to assessment pathway"
+        >
+          <li>
+            <strong>Learning outcome</strong>Analyse sound culture and
+            communicate research.
+          </li>
+          <li>
+            <strong>Learning resources</strong>Preparatory reading, listening
+            and HTML lectures.
+          </li>
+          <li>
+            <strong>Guided practice</strong>Develop a focused research question.
+          </li>
+          <li class="checkpoint">
+            <strong>Formative assessment</strong>Present research area, question
+            and methodology at the essay-writing surgery.
+          </li>
+          <li>
+            <strong>Summative assessment</strong>Write a 2,500-word critical
+            essay.
+          </li>
+          <li>
+            <strong>Developmental feedback</strong>Moodle and Online Assessment
+            Tool.
+          </li>
+        </ol>
+        <p class="small">
+          The 2014–15 Term 2 curriculum integrates readings, listening,
+          discussion and an essay-writing surgery. A separate January 2016 HTML
+          lecture and approved assessment brief illustrate the same approach in
+          practice.
+        </p>
+        <div class="grid compact-cards">
+          <article class="card">
+            <h3>Authentic assessment</h3>
+            <p>
+              Sound Practitioners 2 asks students to research the industry,
+              engage with a practitioner and produce a 2,000-word critical
+              report.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Professional quality</h3>
+            <p>
+              Approved briefs specify learning outcomes, task requirements,
+              weightings, submission procedures and assessment governance.
+            </p>
+          </article>
+        </div>
+        <p>
+          <a class="evidence-link" href="#term-curriculum"
+            >Explore the 11-week curriculum and assessment preparation →</a
+          >
+        </p>
+        <p>
+          <span class="tag">Instructional design</span
+          ><span class="tag">Instructor-led learning</span
+          ><span class="tag">Blended learning</span
+          ><span class="tag">Assessment alignment</span
+          ><span class="tag">SME collaboration</span>
+        </p>
+        <div class="curr-quiz" id="formative-example">
+          <p class="kicker">Try a formative learning activity</p>
+          <h3>Developing a research question</h3>
+          <p class="small">
+            New portfolio activity (2026), based on the original Sound Cultures
+            teaching approach; not an original 2016 interactive assessment.
+          </p>
+          <form id="research-quiz">
+            <fieldset>
+              <legend>
+                Which question provides the strongest starting point for a
+                focused research project?
+              </legend>
+              <label
+                ><input type="radio" name="question" value="a" required />
+                <span>What is sound art?</span></label
+              >
+              <label
+                ><input type="radio" name="question" value="b" />
+                <span
+                  >How does Christina Kubisch’s
+                  <em>Electrical Walks</em> challenge conventional listening
+                  practices?</span
+                ></label
+              >
+              <label
+                ><input type="radio" name="question" value="c" />
+                <span>Is experimental music interesting?</span></label
+              >
+            </fieldset>
+            <button type="submit">Check answer</button
+            ><button type="reset">Try again</button>
+            <p
+              id="research-feedback"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+            ></p>
+          </form>
+          <noscript
+            ><p>
+              Feedback: the Electrical Walks question identifies a specific work
+              and analytical focus. The first is too broad; the third invites a
+              subjective judgement rather than research.
+            </p></noscript
+          >
+        </div>
+      </section>
+      <section id="evidence">
+        <p class="kicker">03 / Selected learning resources</p>
+        <h2>Explore the work</h2>
+        <div class="evidence-grid compact-cards">
+          <article class="card">
+            <p class="section-label">Teaching resource · January 2016</p>
+            <h3>Sound Cultures: Research, Meaning &amp; Representation</h3>
+            <p>
+              A web-authored lecture that guides learners from a broad topic
+              towards a researchable question and critical argument.
+            </p>
+            <a class="evidence-link" href="#lecture-example"
+              >View teaching resource example →</a
+            >
+          </article>
+          <article class="card">
+            <p class="section-label">Approved UAL assessment brief</p>
+            <h3>Sound Culture: Perception &amp; Communication 2</h3>
+            <p>
+              Learning outcomes aligned with independent research and written
+              critical analysis.
+            </p>
+            <a class="evidence-link" href="#essay-example"
+              >View assessment example →</a
+            >
+          </article>
+          <article class="card">
+            <p class="section-label">Approved UAL assessment brief</p>
+            <h3>Sound Practitioners 2</h3>
+            <p>
+              Work-related enquiry and professional communication through an
+              industry research project.
+            </p>
+            <a class="evidence-link" href="#industry-example"
+              >View assessment example →</a
+            >
+          </article>
+          <article class="card">
+            <p class="section-label">Approved UAL assessment brief</p>
+            <h3>Compositional Strategies</h3>
+            <p>
+              A major creative project supported by specialist skills
+              development and reflective contextualisation.
+            </p>
+            <a class="evidence-link" href="#composition-example"
+              >View assessment example →</a
+            >
+          </article>
+        </div>
+        <h3 style="margin-top: 24px">Assessment design in practice</h3>
+        <p>
+          Different outcomes require different ways of demonstrating competence.
+          These short excerpts are transcribed from the approved institutional
+          briefs.
+        </p>
+        <div class="curr-grid">
+          <article class="card">
+            <p class="kicker">Critical enquiry · 50%</p>
+            <h3>2,500-word essay</h3>
+            <blockquote class="curr-quote">
+              “develop a question, which might arise from your practice or from
+              one of the topics debated in the lecture”
+            </blockquote>
+            <p>
+              <strong>Assesses:</strong> research, critical argument and written
+              communication.
+            </p>
+            <p class="small">
+              Sound Culture: Perception &amp; Communication 2 · approved brief,
+              p. 3.
+            </p>
+            <a class="evidence-link" href="#essay-example"
+              >See assessment requirements →</a
+            >
+          </article>
+          <article class="card">
+            <p class="kicker">Professional enquiry · 50%</p>
+            <h3>2,000-word industry project</h3>
+            <blockquote class="curr-quote">
+              “You will need to work out questions to ask and the topics you
+              would like to cover.”
+            </blockquote>
+            <p>
+              <strong>Assesses:</strong> professional communication, preparation
+              and applied research.
+            </p>
+            <p class="small">Sound Practitioners 2 · approved brief, p. 3.</p>
+            <a class="evidence-link" href="#industry-example"
+              >See assessment requirements →</a
+            >
+          </article>
+          <article class="card">
+            <p class="kicker">Creative application · 50%</p>
+            <h3>Major sound project</h3>
+            <blockquote class="curr-quote">
+              “a substantial and original piece of creative sound work”
+            </blockquote>
+            <p>
+              <strong>Assesses:</strong> specialist skills, creative application
+              and critical reflection, including a 1,000-word contextualisation.
+            </p>
+            <p class="small">
+              Compositional Strategies · approved brief, pp. 3–4.
+            </p>
+            <a class="evidence-link" href="#composition-example"
+              >See assessment requirements →</a
+            >
+          </article>
+        </div>
+        <p class="small">
+          The mid-term research presentation and group critique support
+          formative development. The cards use text excerpts, not images of the
+          original PDFs.
+        </p>
+      </section>
+      <section id="details" class="detail-section">
+        <p class="kicker">Supporting evidence</p>
+        <h2>Further detail</h2>
+        <p class="small">
+          Selected examples are summarised from the teaching materials and
+          institutional briefs.
+        </p>
+        <details id="term-curriculum" class="evidence-details">
+          <summary>
+            Full term curriculum: Sound Culture: Perception &amp; Communication
+            2 (2014–15)
+          </summary>
+          <div class="details-content">
+            <p class="meta">
+              BA (Hons) Sound Arts &amp; Design · Term 2 · 2014–15 · Tutor: Lee
+              Ingleton
+            </p>
+            <h3>Curriculum aim</h3>
+            <p>
+              Develop an understanding of the major paradigms shaping
+              twentieth-century art and their relevance to contemporary
+              aesthetic practice. Connect sound arts with historical and
+              socio-political contexts, identity, difference and subjectivity.
+            </p>
+            <h3>Teaching and learning approach</h3>
+            <p>
+              Weekly topics combine preparatory reading, curated audio-visual
+              material, listening and discursive lectures. Research methods are
+              introduced early, with a dedicated mid-term essay-writing surgery
+              and a planned exhibition or performance visit.
+            </p>
+            <ol class="term-sequence" aria-label="Weekly curriculum sequence">
+              <li>
+                <span class="week-date">12 Jan</span>
+                <div>
+                  <h4>Research: Meaning: Representation</h4>
+                  <p>
+                    Research questions and methodology; meaning and
+                    representation in sound arts.
+                  </p>
+                  <p class="small">Stuart Hall, Representation (1997).</p>
+                </div>
+              </li>
+              <li>
+                <span class="week-date">19 Jan</span>
+                <div>
+                  <h4>The Canon as Taste-Maker</h4>
+                  <p>
+                    Canon formation, representation and historical sound art
+                    traditions.
+                  </p>
+                  <p class="small">
+                    Marcia J. Citron, Gender and the Musical Canon (1993).
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="week-date">26 Jan</span>
+                <div>
+                  <h4>Art and the Archive</h4>
+                  <p>
+                    Social relations, identity narratives and archival case
+                    studies.
+                  </p>
+                  <p class="small">
+                    Kate Eichhorn, The Archival Turn in Feminism (2013).
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="week-date">2 Feb</span>
+                <div>
+                  <h4>Sound Arts, Acoustics and Audio-technical Discourse</h4>
+                  <p>
+                    Connections between sound technology and cultural context;
+                    acousmatic music and schizophonia.
+                  </p>
+                  <p class="small">Jonathan Sterne, The Audible Past (2003).</p>
+                </div>
+              </li>
+              <li>
+                <span class="week-date">9 Feb</span>
+                <div>
+                  <h4>Sound as Historical Cultural Artefact</h4>
+                  <p>
+                    Sound reproduction, hearing technologies and the
+                    relationship between sound, speech and writing.
+                  </p>
+                  <p class="small">
+                    Jonathan Sterne, “A Machine to Hear for Them” (2001).
+                  </p>
+                </div>
+              </li>
+              <li class="milestone">
+                <span class="week-date">16 Feb</span>
+                <div>
+                  <h4>Essay Writing Surgery</h4>
+                  <p>
+                    Students present their research area, question and
+                    methodology; review topic selection, question formulation
+                    and comparative or genealogical approaches.
+                  </p>
+                  <p class="small">
+                    Assessment preparation and student presentations.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="week-date">23 Feb</span>
+                <div>
+                  <h4>20th Century Avant-garde Art Discourses</h4>
+                  <p>
+                    Modernist and postmodernist traditions, disruption,
+                    ambiguity and dialogic approaches.
+                  </p>
+                  <p class="small">
+                    Grant H. Kester, Conversation Pieces (2004).
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="week-date">2 Mar</span>
+                <div>
+                  <h4>Paradigms of Site Specificity</h4>
+                  <p>
+                    Space and place; experiential, institutional and discursive
+                    approaches.
+                  </p>
+                  <p class="small">
+                    Miwon Kwon, One Place After Another (2004).
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="week-date">9 Mar</span>
+                <div>
+                  <h4>Sound Arts, Politics and Activism</h4>
+                  <p>
+                    Politics, collective practice, public and private space, and
+                    field recording.
+                  </p>
+                  <p class="small">Lauren Berlant, Cruel Optimism (2011).</p>
+                </div>
+              </li>
+              <li>
+                <span class="week-date">16 Mar</span>
+                <div>
+                  <h4>Performance and Performativity</h4>
+                  <p>
+                    Historical and contemporary performance paradigms; vocal
+                    performance and identity.
+                  </p>
+                  <p class="small">
+                    Alejandro Madrid, “Why Music and Performance Studies? Why
+                    Now?” (2009).
+                  </p>
+                </div>
+              </li>
+              <li class="milestone">
+                <span class="week-date">23 Mar</span>
+                <div>
+                  <h4>Exhibition / Performance outing</h4>
+                  <p>Scheduled visit to an exhibition or performance.</p>
+                  <p class="small">Experiential learning.</p>
+                </div>
+              </li>
+            </ol>
+            <div class="note">
+              <h3>Assessment preparation</h3>
+              <p>
+                The sequence moves from research methods and conceptual
+                frameworks to a student presentation of the research question
+                and methodology, then further disciplinary exploration. The
+                essay-writing surgery is a formative checkpoint supporting
+                independent enquiry and written assessment.
+              </p>
+            </div>
+            <p class="small">
+              Source: original 2014–15 Term 2 teaching outline (TXT.rtf),
+              summarised here. The separately dated January 2016 lecture and
+              March 2016 assessment brief are supporting examples from a later
+              delivery; they are not presented as records of the same cohort.
+            </p>
+          </div>
+        </details>
+        <details id="lecture-example" class="evidence-details">
+          <summary>HTML lecture: developing a research question</summary>
+          <div class="details-content">
+            <p class="meta">
+              Sound Cultures · BA2:01 · 12 January 2016 · BA Sound Arts &amp;
+              Design
+            </p>
+            <p>
+              <a class="cta" href="sound-cultures-lecture.html"
+                >Open the Sound Cultures lecture →</a
+              >
+            </p>
+            <h3>Learning activity sequence</h3>
+            <div class="steps">
+              <div class="step">
+                <strong>Prepare</strong>Recommended reading and listening
+              </div>
+              <div class="step">
+                <strong>Choose</strong>Identify a topic related to the lecture
+                themes or own practice
+              </div>
+              <div class="step">
+                <strong>Focus</strong>Narrow the topic into a research question
+              </div>
+              <div class="step">
+                <strong>Analyse</strong>Build a critical argument from relevant
+                material
+              </div>
+            </div>
+            <div class="note">
+              <h3>Example of guided enquiry</h3>
+              <p>
+                The lecture models comparative and critical questions, including
+                how listeners perceive a work and how a creative practice
+                challenges established assumptions. Students discuss their own
+                possible research questions before developing their essay.
+              </p>
+              <p class="small">
+                Paraphrased from the original HTML lecture
+                (BA2_SC_2015_01.html). Course notes were made available via
+                Moodle after lectures.
+              </p>
+            </div>
+            <p class="small">
+              A second HTML lecture, dated 24 March 2015, explores political
+              economies in the avant-garde open-work, illustrating the wider
+              body of web-authored teaching resources.
+            </p>
+          </div>
+        </details>
+        <details id="essay-example" class="evidence-details">
+          <summary>Assessment example: Sound Culture essay</summary>
+          <div class="details-content">
+            <p class="meta">
+              PU001331 · 20 credits · Level 5 · Element 2 · 50% weighting
+            </p>
+            <h3>Learning outcomes</h3>
+            <ul>
+              <li>
+                Analyse, evaluate and debate sound art and design theories.
+              </li>
+              <li>
+                Contextualise sound culture in aesthetic, technological and
+                socio-political contexts.
+              </li>
+              <li>
+                Conduct research and communicate findings verbally and in
+                writing.
+              </li>
+            </ul>
+            <h3>Assessment task</h3>
+            <p>
+              A 2,500-word essay on a tutor-agreed topic, based on a focused
+              research question, critical analysis and academic referencing. The
+              brief identifies Turnitin submission and feedback through Moodle
+              and the Online Assessment Tool.
+            </p>
+            <p class="small">
+              Source: BAS2 Sound Culture and Communication element 2 2014-15
+              APPROVED.pdf, pp. 1–3. The submitted brief specifies a March 2016
+              hand-in date.
+            </p>
+          </div>
+        </details>
+        <details id="industry-example" class="evidence-details">
+          <summary>
+            Assessment example: Sound Practitioners industry project
+          </summary>
+          <div class="details-content">
+            <p class="meta">
+              PU000772 · 20 credits · Level 5 · Element 2 · 50% weighting
+            </p>
+            <h3>Learning outcomes</h3>
+            <ul>
+              <li>
+                Analyse a practitioner’s work and relate it to personal
+                practice.
+              </li>
+              <li>
+                Demonstrate knowledge of sound industries and professional
+                opportunities.
+              </li>
+              <li>
+                Apply effective professional communication and research skills.
+              </li>
+            </ul>
+            <h3>Assessment task</h3>
+            <p>
+              Research a chosen industry area, identify and contact a
+              practitioner, prepare questions for a conversation and submit a
+              2,000-word critical summary. This is an example of authentic,
+              work-related assessment.
+            </p>
+            <p class="small">
+              Source: BAS2 Sound Practs E2_approved.pdf, pp. 1–3 (2016
+              submission).
+            </p>
+          </div>
+        </details>
+        <details id="composition-example" class="evidence-details">
+          <summary>
+            Assessment example: Compositional Strategies major project
+          </summary>
+          <div class="details-content">
+            <p class="meta">
+              PU000770 · 40 credits · Level 5 · Element 2 · 50% weighting
+            </p>
+            <p>
+              Students explore specialist techniques, develop a creative project
+              and discuss their developing work in group sessions. Assessment
+              combines an original creative sound work with a 1,000-word
+              contextual reflection on research, process and critical appraisal.
+            </p>
+            <p class="small">
+              Source: BASAD2 Comp Strategies E2_APPROVED.pdf, pp. 1 and 3 (2015
+              submission).
+            </p>
+          </div>
+        </details>
+        <details class="evidence-details">
+          <summary>
+            Teaching scope, learner support and professional recognition
+          </summary>
+          <div class="details-content">
+            <ul>
+              <li>
+                BA and MA teaching, including archive-based MA learning
+                resources and technical teaching in Max/MSP and sound
+                technologies.
+              </li>
+              <li>
+                BA2 year tutor in 2015 for a cohort of approximately 40,
+                including support in accessing university disability and access
+                services.
+              </li>
+              <li>
+                MA Sound Arts and Design teaching, 2014–2016; covered
+                course-leader duties during a sabbatical in 2015.
+              </li>
+              <li>
+                Supervised approximately five final-year BA and MA students
+                annually.
+              </li>
+              <li>
+                Fellow of the Higher Education Academy (2016); student-voted
+                Arts SU teaching recognition in 2016–17.
+              </li>
+            </ul>
+          </div>
+        </details>
+        <details class="evidence-details">
+          <summary>
+            Transfer to professional learning product development
+          </summary>
+          <div class="details-content">
+            <div class="grid compact-cards">
+              <article class="card">
+                <h3>Learning design</h3>
+                <p>
+                  Translate syllabus requirements into structured learning
+                  objectives, teaching activities and assessment. Develop
+                  instructor-led and digital resources that prepare learners for
+                  the required performance.
+                </p>
+              </article>
+              <article class="card">
+                <h3>Assessment and quality</h3>
+                <p>
+                  Work with approved specifications, collaborate with specialist
+                  contributors, provide feedback and respect formal assessment
+                  governance. Professional certification item design would
+                  require additional blueprint and validation processes.
+                </p>
+              </article>
+            </div>
+          </div>
+        </details>
+        <details class="evidence-details">
+          <summary>Sources and attribution</summary>
+          <div class="details-content">
+            <p>
+              Based on the academic evidence record, the 2014–15 Term 2
+              curriculum outline, the Sound Cultures HTML teaching materials and
+              the three approved UAL assignment briefs listed above. The
+              institutional briefs illustrate curriculum and assessment design;
+              individual authorship of every brief is not asserted. Original
+              materials, images and third-party media remain subject to their
+              respective rights. No learner work or individual assessment
+              records are reproduced.
+            </p>
+          </div>
+        </details>
+        <p>
+          <a class="cta" href="../../index.html#curriculum"
+            >← Return to learning design portfolio</a
+          >
+        </p>
+      </section>
+      <section id="related-evidence" class="curr-related">
+        <p class="kicker">Connected evidence</p>
+        <h2>From higher education to professional learning</h2>
+        <div class="curr-grid">
+          <article class="card">
+            <h3>Her Noise Archive</h3>
+            <p>
+              Postgraduate archive-based teaching, multimedia learning resources
+              and international knowledge exchange.
+            </p>
+            <a class="evidence-link" href="../hernoise/index.html#ma-teaching"
+              >Explore MA teaching →</a
+            >
+          </article>
+          <article class="card">
+            <h3>Inclusive learning</h3>
+            <p>
+              Student partnership, curriculum development and accessible
+              learning activities.
+            </p>
+            <a class="evidence-link" href="../inclusive-learning/index.html"
+              >Explore inclusive learning →</a
+            >
+          </article>
+          <article class="card">
+            <h3>Articulate Rise and Storyline</h3>
+            <p>
+              Transferring instructional design, formative feedback and quality
+              assurance into digital learning products.
+            </p>
+            <a class="evidence-link" href="../../index.html#articulate"
+              >Explore both demonstrations →</a
+            >
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      Lee Ingleton · Learning design portfolio · UAL curriculum and assessment
+    </footer>
+    <script>
+      function revealTarget() {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target && target.tagName === "DETAILS") {
+          target.open = true;
+          target.scrollIntoView({ block: "start" });
+        }
+      }
+      window.addEventListener("hashchange", revealTarget);
+      window.addEventListener("DOMContentLoaded", revealTarget);
+      document.querySelectorAll('a[href^="#"]').forEach((a) =>
+        a.addEventListener("click", () => {
+          const t = document.getElementById(a.hash.slice(1));
+          if (t && t.tagName === "DETAILS") t.open = true;
+        }),
+      );
+      const quiz = document.getElementById("research-quiz");
+      const feedback = document.getElementById("research-feedback");
+      const explanations = {
+        a: "Not quite. This is too broad for a focused research project. Identify a specific work, context or problem.",
+        b: "Well chosen. This identifies a specific work, a clear analytical focus and a manageable area of enquiry.",
+        c: "Not quite. This invites a subjective judgement rather than a sustained critical investigation.",
+      };
+      quiz.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const choice = new FormData(quiz).get("question");
+        feedback.textContent =
+          explanations[choice] || "Choose a question first.";
+      });
+      quiz.addEventListener("reset", () => {
+        feedback.textContent = "";
+      });
+      quiz.addEventListener("change", () => {
+        feedback.textContent = "";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+/* Optional final overrides for legacy case studies. Load AFTER their existing CSS. */
+:root {--ink:#172a43;--muted:#43566b;--accent:#214f9a;--paper:#f5f7fb;--white:#fff;--line:#cdd8e9;--soft:#e8effb;}
+body{background:var(--paper);color:var(--ink)} header{background:#172a43} header small{color:#dce7f8} nav{border-color:var(--line)} main>section{border-bottom-color:#9db4dc} .tag{background:var(--soft);color:#254470}.case-link,.cta{background:var(--accent);color:white}.case-link:hover,.cta:hover{background:#173a72} a{color:var(--accent)}header a{color:white}
+@media print{.case-link,.cta{background:white;color:var(--ink)}}

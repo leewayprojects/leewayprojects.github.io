@@ -1,0 +1,9 @@
+LEE INGLETON — INTERVIEW PORTFOLIO / CONSOLIDATED REFINEMENT
+
+Back up your current learning-portfolio folder first. Extract the learning-portfolio folder from this ZIP into the existing leeway-3 website, allowing updated HTML and CSS/JS files to replace the earlier versions. All packaged original images, the Latvia training PDF and historical teaching resources are retained. The reconstructed research-question quiz has been removed.
+
+Open learning-portfolio/index.html using WAMP or VS Code Live Server. Start with the interview walkthrough. Both Articulate Review 360 links are preserved; confirm that they open without your signed-in account before the interview.
+
+The Still Waiting image is hosted elsewhere in your leeway-3 site (assets/images/projects/swdg330-300x300.jpg). Its existing relative path is retained; if unavailable the figure is hidden, while the original project link remains. The legacy 2015 MA teaching resource keeps its original layout and older media links; some external media may not work. The original Latvia training PDF is retained as requested. Verify permissions before publishing the site; noindex is not access control.
+
+The AI workflow, change log and dependency diagram are clearly labelled independent or illustrative examples, not claims about employer processes. Existing page-specific styles were retained with a shared interview.css and interview.js refinement layer.

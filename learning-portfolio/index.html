@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex, nofollow, noarchive" name="robots"/>
+<meta content="no-referrer" name="referrer"/>
+<title>Lee Ingleton | Learning Design Portfolio</title>
+<style>
+      :root {
+        --ink: #172a38;
+        --muted: #455967;
+        --accent: #176d6b;
+        --paper: #f5f4ef;
+        --white: #fff;
+        --line: #cbd5d3;
+        --soft: #e6efeb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          16px/1.6 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+      a:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #b66b20;
+        outline-offset: 4px;
+      }
+      .skip {
+        position: absolute;
+        left: 1rem;
+        top: -8rem;
+        background: white;
+        padding: 0.5rem;
+        z-index: 10;
+      }
+      .skip:focus {
+        top: 1rem;
+      }
+      header {
+        background: #19363d;
+        color: white;
+        padding: 22px max(5vw, 24px);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header strong {
+        letter-spacing: 0.07em;
+      }
+      header small {
+        color: #d9e8e4;
+      }
+      header a {
+        color: white;
+        font-size: 0.88rem;
+      }
+      nav {
+        background: white;
+        border-bottom: 1px solid var(--line);
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        padding: 12px max(5vw, 24px);
+        display: flex;
+        gap: 12px 24px;
+        flex-wrap: wrap;
+        font-size: 0.87rem;
+        font-weight: 650;
+      }
+      nav a {
+        text-decoration: none;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      main {
+        max-width: 1120px;
+        margin: auto;
+        padding: 0 36px 48px;
+      }
+      section {
+        padding: 34px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      [id] {
+        scroll-margin-top: 100px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+      h1 {
+        font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+        line-height: 1.04;
+        letter-spacing: -0.05em;
+        margin-bottom: 16px;
+        max-width: 900px;
+      }
+      h2 {
+        font-size: clamp(1.55rem, 3vw, 2.2rem);
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+        margin-bottom: 12px;
+      }
+      h3 {
+        font-size: 1.18rem;
+        line-height: 1.25;
+        margin-bottom: 9px;
+      }
+      p {
+        margin-bottom: 12px;
+      }
+      .kicker {
+        color: var(--accent);
+        font-weight: 750;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+        font-size: 0.73rem;
+        margin-bottom: 10px;
+      }
+      .lead {
+        font-size: 1.12rem;
+        max-width: 850px;
+        color: var(--muted);
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-bottom: 14px;
+      }
+      .hero {
+        padding-top: 38px;
+      }
+      .credentials {
+        font-weight: 650;
+        font-size: 0.94rem;
+        margin-bottom: 18px;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin: 18px 0 0;
+      }
+      .stat {
+        background: white;
+        border-top: 3px solid var(--accent);
+        padding: 13px 15px;
+        min-width: 0;
+      }
+      .stat strong {
+        font-size: 1.6rem;
+        line-height: 1.2;
+        display: block;
+      }
+      .stat span {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+      }
+      .card {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 22px;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .featured {
+        border-top: 3px solid var(--accent);
+      }
+      .card p {
+        max-width: 100%;
+      }
+      .card .meta {
+        margin-bottom: 12px;
+      }
+      .card ul {
+        margin: 0 0 15px;
+        padding-left: 19px;
+      }
+      .card li {
+        margin: 3px 0;
+      }
+      .tags {
+        margin: 5px 0 13px;
+      }
+      .tag {
+        display: inline-block;
+        background: var(--soft);
+        color: #204e4c;
+        font-size: 0.77rem;
+        font-weight: 650;
+        padding: 3px 8px;
+        border-radius: 3px;
+        margin: 0 4px 5px 0;
+      }
+      .case-link {
+        display: inline-block;
+        background: var(--accent);
+        color: white;
+        padding: 10px 15px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 650;
+        font-size: 0.92rem;
+        margin-top: auto;
+      }
+      .case-link:hover {
+        background: #104c4a;
+      }
+      .card .last {
+        margin-bottom: 0;
+      }
+      .metrics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 24px;
+        margin: 2px 0 14px;
+      }
+      .metrics div {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .metrics strong {
+        display: block;
+        color: var(--ink);
+        font-size: 1.42rem;
+        line-height: 1.2;
+      }
+      .small {
+        color: var(--muted);
+        font-size: 0.84rem;
+      }
+      .process {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 8px;
+        margin: 16px 0;
+      }
+      .process div {
+        border-top: 2px solid var(--accent);
+        background: white;
+        padding: 12px;
+        font-size: 0.83rem;
+      }
+      .process strong {
+        display: block;
+        color: var(--accent);
+        margin-bottom: 4px;
+      }
+      .toolset {
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      footer {
+        max-width: 1120px;
+        margin: auto;
+        padding: 0 36px 28px;
+        color: var(--muted);
+        font-size: 0.83rem;
+      }
+      @media (max-width: 680px) {
+        main {
+          padding: 0 20px 34px;
+        }
+        header {
+          padding: 18px 20px;
+        }
+        nav {
+          position: static;
+          padding: 11px 20px;
+          gap: 9px 16px;
+        }
+        section {
+          padding: 28px 0;
+        }
+        [id] {
+          scroll-margin-top: 12px;
+        }
+        .hero {
+          padding-top: 28px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .card {
+          padding: 18px;
+        }
+        .stats {
+          gap: 7px;
+        }
+        .stat {
+          padding: 10px 8px;
+        }
+        .stat strong {
+          font-size: 1.22rem;
+        }
+        .stat span {
+          font-size: 0.76rem;
+        }
+        .process {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        footer {
+          padding: 0 20px 22px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          font-size: 10pt;
+        }
+        header,
+        nav,
+        footer,
+        .skip {
+          display: none;
+        }
+        main {
+          max-width: none;
+          padding: 0;
+        }
+        section {
+          padding: 14px 0;
+          break-inside: avoid;
+        }
+        h1 {
+          font-size: 30pt;
+        }
+        h2 {
+          font-size: 18pt;
+        }
+        .card {
+          padding: 12px;
+          break-inside: avoid;
+        }
+        .grid {
+          gap: 10px;
+        }
+        .case-link {
+          background: white;
+          color: var(--ink);
+          padding: 0;
+          text-decoration: underline;
+        }
+        .process div {
+          padding: 7px;
+        }
+        .stat {
+          padding: 8px;
+        }
+      }
+      :root {
+        --ink: #172a43;
+        --muted: #43566b;
+        --accent: #214f9a;
+        --paper: #f5f7fb;
+        --line: #cdd8e9;
+        --soft: #e8effb;
+      }
+      header { background: #172a43; }
+      header small { color: #dce7f8; }
+      main > section { border-bottom-color: #9db4dc; }
+      .tag { color: #254470; }
+      .case-link:hover { background: #173a72; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; align-items: center; margin: 1.2rem 0; }
+      .hero-actions a { font-weight: 650; }
+      .evidence-image { margin: 0 0 1rem; width: 100%; }
+      .evidence-image img { display: block; width: 100%; height: auto; background: var(--soft); border: 1px solid var(--line); border-radius: .4rem; }
+      .evidence-image figcaption { margin-top: .35rem; color: var(--muted); font-size: .82rem; }
+      .case-preview img { height: auto; aspect-ratio: 2 / 1; object-fit: contain; }
+      .supporting-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .workshop-feature { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1.5rem; border-top: 3px solid var(--accent); }
+      .workshop-feature .evidence-image { margin: 0; }
+      .workshop-feature img { width: 100%; }
+      .workshop-feature .case-link { margin-top: .2rem; }
+      .course-overview { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; gap: 1.5rem; width: 100%; }
+      .course-overview .case-link { margin: .25rem 0 1rem; }
+      .course-cover img { aspect-ratio: 16 / 9; object-fit: cover; }
+      .qa-exercise { margin-top: 1.4rem; padding: 1.15rem; width: 100%; background: var(--soft); border-radius: .45rem; border-top: 2px solid var(--accent); }
+      .qa-exercise figure { max-width: 42rem; }
+      .qa-exercise details + details { border-top: 1px solid #adc1e3; }
+      .qa-exercise summary { cursor: pointer; color: var(--accent); font-weight: 650; padding: .65rem 0; }
+      summary:focus-visible { outline: 3px solid #b66b20; outline-offset: 3px; }
+      .detail-body dt { font-weight: 700; }
+      .detail-body dd { margin: 0 0 .6rem; }
+      @media (max-width: 800px) { .supporting-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (max-width: 680px) {
+        .supporting-grid, .workshop-feature, .course-overview { grid-template-columns: 1fr; }
+        .workshop-feature { gap: 1rem; }
+        .course-overview { gap: .35rem; }
+      }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      @media print { .hero-actions { display: none; } .evidence-image { break-inside: avoid; } }
+      .hernoise-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; }
+      .hernoise-stats .stat { background: var(--soft); }
+    </style>
+<link href="assets/interview.css" rel="stylesheet"/></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div>
+<strong>LEE INGLETON</strong><br/><small>Learning design &amp; digital learning</small>
+</div>
+<a href="https://leewayprojects.github.io/">Leeway Projects ↗</a>
+</header>
+<nav aria-label="Portfolio navigation"><a href="#profile">Overview</a><a href="#featured-heading">Learning design</a><a href="#more-heading">Wider experience</a><a href="#production-delivery">QA &amp; delivery</a><a href="#articulate">Recent demonstrations</a><a href="#practice">Professional practice</a></nav>
+<main id="main">
+<section class="hero" id="profile">
+<p class="kicker">
+          Learning design portfolio / Selected professional work
+        </p>
+<h1>Designing learning.<br/>Making knowledge accessible.</h1>
+<p class="lead">I develop structured, accessible learning products by combining instructional design, digital learning development, specialist collaboration and enterprise content quality assurance. My experience spans instructor-led and virtual learning, multilingual Moodle development, technical education and international project delivery.</p>
+<p class="credentials">
+          PhD · Fellow of the Higher Education Academy · PM² Essentials
+        </p>
+<div class="hero-actions">
+<a class="case-link" href="#featured-heading">Explore professional experience ↓</a>
+<a href="#articulate">Recent learning prototypes ↓</a>
+</div>
+<div class="stats"><div class="stat"><strong>6 years</strong><span>University teaching</span></div><div class="stat"><strong>5 languages</strong><span>Multilingual learning delivery</span></div><div class="stat"><strong>700+</strong><span>Enterprise pages supported / reviewed</span></div></div>
+<div class="portfolio-route"><p class="kicker">Interview walkthrough · 20 minutes</p><p class="route-intro">A short presentation route through established professional experience, followed by recent authoring-tool development. Original evidence is available for discussion.</p><div class="route-links"><a href="assets/eqpay4all/index.html"><b>01</b> Delivered learning product <small>4 min</small></a><a href="assets/curriculum/index.html"><b>02</b> Curriculum &amp; assessment <small>4 min</small></a><a href="#more-heading"><b>03</b> Wider learning experience <small>3 min</small></a><a href="assets/quality-assurance/index.html"><b>04</b> Enterprise QA <small>2 min</small></a><a href="assets/project-management/index.html"><b>05</b> Project delivery <small>2 min</small></a><a href="#articulate"><b>06</b> Recent learning prototypes <small>3 min</small></a></div><p class="small">Allow one minute each for introduction and conclusion. Supporting evidence is optional.</p></div></section>
+<section aria-labelledby="featured-heading">
+<p class="kicker">Core experience / Learning design</p>
+<h2 id="featured-heading">Delivered learning products and curriculum</h2>
+<div class="grid">
+<article class="card featured" id="eqpay">
+<p class="kicker">01 / Digital learning development</p>
+<h3>EqualPay4All Virtual Think Tank</h3>
+<figure class="evidence-image case-preview">
+<img alt="Moodle catalogue showing the four EqualPay4All courses." decoding="async" height="407" loading="lazy" src="assets/eqpay4all/moodle-course-catalogue.webp" width="1200"/>
+<figcaption>EqualPay4All Moodle course catalogue</figcaption>
+</figure>
+<p class="meta">
+              Future Needs · Erasmus+ · 2024–2025<br/>Innovation Project
+              Manager &amp; Digital Lead
+            </p>
+<p>
+              Led the delivery of a multilingual Moodle learning environment,
+              from course architecture and learner documentation to partner
+              training, localisation and pilot evaluation.
+            </p>
+<div class="metrics">
+<div><strong>129</strong>Registered accounts</div>
+<div><strong>4</strong>Modules</div>
+<div><strong>26</strong>Pilot participants</div>
+</div>
+<div class="tags">
+<span class="tag">LMS development</span><span class="tag">Blended learning</span><span class="tag">Localisation QA</span>
+</div>
+<a class="case-link" href="assets/eqpay4all/index.html">Explore EqualPay4All →</a>
+</article>
+<article class="card featured" id="curriculum">
+<p class="kicker">02 / Curriculum and assessment</p>
+<h3>University of the Arts London</h3>
+<figure class="evidence-image case-preview">
+<img alt="Rebuilt Sound Cultures teaching page with an activity on developing a research question." decoding="async" height="576" loading="lazy" src="assets/curriculum/sound-cultures-preview.webp" width="1200"/>
+<figcaption>Sound Cultures teaching resource</figcaption>
+</figure>
+<p class="meta">
+              London College of Communication · 2011–2017<br/>Visiting /
+              Associate Lecturer
+            </p>
+<p>
+              Designed and delivered undergraduate and postgraduate learning,
+              connecting learning outcomes, web-authored resources, formative
+              activities and authentic assessment.
+            </p>
+<div class="metrics">
+<div><strong>2</strong>BA modules led</div>
+<div><strong>11 weeks</strong>Sample curriculum</div>
+<div><strong>FHEA</strong>2016</div>
+<div><strong>Winner</strong>Student-voted teaching award</div></div>
+<div class="tags">
+<span class="tag">Curriculum design</span><span class="tag">Instructor-led learning</span><span class="tag">Assessment</span>
+</div>
+<a class="case-link" href="assets/curriculum/index.html">Explore UAL curriculum →</a>
+</article>
+</div>
+</section><section aria-labelledby="more-heading">
+<p class="kicker">Additional evidence / Wider experience</p>
+<h2 id="more-heading">Wider learning and knowledge exchange</h2>
+<div class="grid supporting-grid">
+<article class="card workshop-feature" id="workshops">
+<div>
+<p class="kicker">03 / Facilitated learning</p>
+<h3>Facilitated learning and international knowledge exchange</h3>
+<p>
+                Experiential workshop at SAVVY Contemporary (2022), virtual
+                facilitation at Maynooth University (2021), and specialist
+                knowledge transfer at Tokyo University of the Arts (2019).
+              </p>
+<div class="tags">
+<span class="tag">Adult learning</span><span class="tag">VILT</span><span class="tag">Expert collaboration</span>
+</div>
+<a class="case-link" href="assets/workshops/index.html">Explore facilitated learning →</a>
+</div>
+<figure class="evidence-image">
+<a aria-label="Explore the Berlin workshop case study" href="assets/workshops/index.html">
+<img alt="Waiting as Listening, the workshop title graphic with overlapping spots of colour." decoding="async" height="715" loading="lazy" src="assets/workshops/waiting-as-listening.webp" width="1390"/>
+</a>
+<figcaption>Waiting as Listening · <a href="https://savvy-contemporary.com/en/events/2022/here-now-then-there/">SAVVY Contemporary workshop programme</a></figcaption>
+</figure>
+</article>
+<article class="card workshop-feature" id="hernoise">
+<div>
+<p class="kicker">04 / Knowledge architecture and digital resources</p>
+<h3>Her Noise Archive and SGFA research network</h3>
+<p class="meta">UAL · CRiSAP · Electra · 2010–present</p>
+<p>Archival cataloguing, digital publishing, guest-curator mentoring and international knowledge exchange.</p>
+<div class="tags">
+<span class="tag">Information architecture</span>
+<span class="tag">Digital publishing</span>
+<span class="tag">Accessibility</span>
+</div>
+<a class="case-link" href="assets/hernoise/index.html">Explore Her Noise →</a>
+</div>
+<div>
+<div class="stats hernoise-stats"><figure class="evidence-image"><img alt="Her Noise digital archive website" decoding="async" loading="lazy" src="assets/hernoise/images/hernoise-website.png"/><figcaption>Public-facing digital archive · full collection and reach data in the case study.</figcaption></figure></div>
+<p class="last"><a href="https://hernoise.org/" rel="noopener noreferrer" target="_blank">Visit the live website ↗</a></p>
+</div>
+</article>
+<article class="card portfolio-inclusion" id="inclusive"><div><p class="kicker">05 / Inclusive learning</p><h3>Student partnership and accessibility by design</h3><p>Accessibility by design, individual learner support and equivalent learning experiences in digital resources.</p><p class="last small">
+              Co-creation · learner support · accessible organisation
+            </p></div>
+<a class="case-link" href="assets/inclusive-learning/index.html">Explore inclusive learning →</a></article>
+</div>
+</section><section id="production-delivery"><p class="kicker">Core experience / Commercial production</p><h2>Quality-controlled content and project delivery</h2><div class="grid"><article class="card" id="production">
+<p class="kicker">06A / Enterprise content quality</p>
+<h3>TransPerfect / Dentsply Sirona</h3>
+<p>Quality-checked multilingual AEM content for 12 Latin American markets and India, coordinating localisation, defect resolution and controlled publishing.</p>
+<p class="last small">
+              Editorial review · localisation · controlled publishing
+            </p>
+<a class="case-link" href="assets/quality-assurance/index.html">Explore enterprise QA →</a></article><article class="card" id="delivery">
+<p class="kicker">06B / Collaborative project delivery</p>
+<h3>Managing resources and specialist inputs</h3>
+<p>Coordinated partner deliverables, milestones, staff timesheets, expenses and payment claims within a seven-partner Erasmus+ consortium.</p>
+<p class="last small">
+              SME collaboration · schedules · expenditure · change tracking
+            </p>
+<a class="case-link" href="assets/project-management/index.html">Explore project delivery →</a></article></div></section>
+
+<section id="articulate">
+<p class="kicker">07 / Continuing professional development · December 2026</p>
+<h2>Articulate Rise and Storyline</h2><p class="lead">These recent independent prototypes apply my established experience in instructional design and editorial quality assurance to new authoring tools. They demonstrate my approach to learning new tools, rather than represent previous commercial Articulate production.</p>
+<div class="card featured" id="rise">
+<h3>01 / Quality Assurance in Digital Learning</h3>
+<div class="course-overview">
+<div>
+<p class="meta">
+                Articulate Rise 360 · Professional development · December 2026
+              </p>
+<p>
+                A self-paced course for learning designers, content developers and
+                editors, drawing on my experience of digital learning production and
+                enterprise content QA.
+              </p>
+<div class="metrics">
+<div><strong>6</strong>Lessons</div>
+<div><strong>20–30 min</strong>Estimated course duration</div>
+<div><strong>80%</strong>Assessment pass mark</div>
+</div>
+<a class="case-link" href="https://360.eu.articulate.com/review/content/10428366-75f7-4d83-883c-c0ba9b014631/review" rel="noopener noreferrer" target="_blank">Launch Rise course in Review 360 ↗</a>
+<p class="small" style="margin: 12px 0 0">
+                Selected independent learning product demonstration; opens in a new
+                tab.
+              </p>
+</div>
+<figure class="evidence-image course-cover">
+<img alt="" decoding="async" height="707" loading="lazy" src="assets/articulate-rise/course-cover.webp" width="1060"/>
+<figcaption>Cover photograph from the Rise course.</figcaption>
+</figure>
+</div>
+<details class="portfolio-expand"><summary>Learning outcomes, design decisions and assessment</summary><div class="portfolio-expand-body"><h3>Learning outcomes</h3><p>
+            Identify four dimensions of quality, apply a structured review
+            workflow, classify quality issues and evaluate publication
+            readiness.
+          </p><h3>Learning design in practice</h3><p>I developed a demonstration course on quality assurance in digital learning. I used process interactions to communicate procedural knowledge, conditional progression to structure the learning experience, sorting activities to develop classification skills, and scenario-based assessment to test applied understanding. My choice of interaction was driven by the learning objective rather than by the availability of the feature.</p><ul>
+<li>
+              Interactive workflow, severity sorting and knowledge checks.
+            </li>
+<li>
+              Labelled sample learning screen with four QA defects and a text
+              alternative.
+            </li>
+<li>
+              Five-question final assessment mapped to the learning objectives.
+            </li>
+<li>Editable QA checklist for workplace application.</li>
+</ul><div class="tags">
+<span class="tag">Constructive alignment</span><span class="tag">Scenario-based learning</span><span class="tag">Accessibility</span><span class="tag">Performance support</span>
+</div></div></details>
+<details class="portfolio-expand"><summary>Optional: inspect the QA exercise and equivalent text version</summary><div class="portfolio-expand-body"><div class="qa-exercise" id="qa-exercise">
+<h3>Try the review exercise</h3>
+<p>Find four things you would flag before publication. Pick one and explain its impact on the learner.</p>
+<figure class="evidence-image">
+<img alt="Sample Customer Service Essentials lesson. The expandable text view contains the same evidence." decoding="async" height="900" loading="lazy" src="assets/qa-review-practice-screen.png" width="1400"/>
+<figcaption>Sample screen from Lesson 4, <cite>Identifying quality issues</cite>.</figcaption>
+</figure>
+<details>
+<summary>Read the sample screen as text</summary>
+<div class="detail-body">
+<p>Lesson 02, Customer Service Essentials. The course is 50% complete.</p>
+<dl>
+<dt>Heading</dt><dd>“Handling customer complants”</dd>
+<dt>Learning objective</dt><dd>Choose an appropriate response to a customer complaint.</dd>
+<dt>Instruction</dt><dd>“Escalate unresolved complaints to your supervisor” appears in pale grey on a very light grey background.</dd>
+<dt>Supporting resource</dt><dd>“Open the complaint-handling guide” appears beside “Error 404 — resource not found”.</dd>
+<dt>Knowledge check</dt><dd>“What is the definition of a customer complaint?” The choices are an expression of dissatisfaction, a request for a product catalogue, and a routine sales enquiry. A Submit button follows.</dd>
+</dl>
+</div>
+</details>
+<details>
+<summary>Compare with the reviewer’s findings</summary>
+<div class="detail-body">
+<ul>
+<li><strong>Editorial.</strong> Correct “complants” to “complaints”.</li>
+<li><strong>Accessibility.</strong> Increase contrast so the instruction is readable.</li>
+<li><strong>Technical.</strong> Repair the broken resource link and retest it.</li>
+<li><strong>Instructional.</strong> Replace the definition check with a scenario that asks learners to choose a response to a complaint.</li>
+</ul>
+</div>
+</details>
+</div></div></details>
+<p class="portfolio-takeaway"><strong>Design focus:</strong> structured learning, procedural knowledge, classification and applied assessment. <a href="#qa-exercise">Inspect the accessible review exercise →</a></p></div>
+<article aria-labelledby="storyline-heading" class="card featured" id="storyline" style="margin-top: 18px">
+<h3 id="storyline-heading">02 / Ready for Release? — Editorial Quality Assurance</h3>
+<div class="course-overview">
+<div>
+<p class="meta">Articulate Storyline 360 · Scenario-based microlearning · December 2026</p>
+<p>A short interactive learning experience in which the learner reviews a fictional certification learning module and decides how to respond to a discrepancy between its content and approved reference material.</p>
+<div class="metrics">
+<div><strong>3</strong>Slides</div>
+<div><strong>3</strong>Decision options</div>
+<div><strong>2 min</strong>Approximate duration</div>
+</div>
+<a class="case-link" href="https://360.eu.articulate.com/review/content/5f854b12-536e-4524-8769-fc523f702c38/review" rel="noopener noreferrer" target="_blank">Launch Storyline demo in Review 360 ↗</a>
+<p class="small last">Independent learning prototype; opens in a new tab.</p>
+</div>
+<div class="qa-exercise" style="margin-top: 0">
+<p class="kicker">Scenario / Accuracy versus deadline</p>
+<p>A key definition differs from the approved reference material. The learning module is scheduled for publication tomorrow.</p>
+<p><strong>What should you do?</strong></p>
+<p class="small last">Make a decision in the interactive demonstration and receive feedback explaining its editorial consequences.</p>
+</div>
+</div>
+<details class="portfolio-expand"><summary>Learning outcome, triggers and response-specific feedback</summary><div class="portfolio-expand-body"><h3>Learning outcome</h3><p>Identify an appropriate editorial response to a content discrepancy, balancing publication deadlines with accuracy, traceability and subject matter expert validation.</p><h3>Learning design in practice</h3><p>I used a short scenario to assess applied judgement rather than recall. Event-driven navigation and response-specific feedback layers explain the consequences of each choice, followed by a concise summary of the editorial principles.</p><ul>
+<li>Custom navigation using Storyline triggers.</li>
+<li>Multiple-choice formative assessment with feedback for each response.</li>
+<li>Accessibility considerations, including logical focus order and keyboard navigation.</li>
+<li>Review workflow: identify, validate and resolve content discrepancies before release.</li>
+</ul><div class="tags">
+<span class="tag">Storyline triggers</span>
+<span class="tag">Feedback layers</span>
+<span class="tag">Formative assessment</span>
+<span class="tag">Editorial judgement</span>
+</div><p class="small last">Tool selection: Rise supports structured course delivery; Storyline enables more customised, slide-based interactions. This fictional scenario is not a representation of any employer’s internal procedures.</p></div></details>
+<p class="portfolio-takeaway"><strong>Design focus:</strong> applied editorial judgement, response-specific feedback and SME validation. Both prototypes are independent learning demonstrations developed in December 2026.</p></article>
+<article class="card featured portfolio-ai" id="ai-development"><p class="kicker">Responsible AI-assisted development</p><h3>AI supports the work; the author remains accountable</h3><p>I used ChatGPT as a drafting and design partner while developing these portfolio demonstrations: refining learning objectives, considering interaction choices, drafting fictional QA scenarios and exploring feedback. I implemented the activities in Rise and Storyline.</p><details class="portfolio-expand"><summary>Example workflow and safeguards</summary><div class="portfolio-expand-body"><p><strong>Example:</strong> the fictional QA screen connects four quality dimensions to a practical review task. The visual and text routes preserve the same evidence and independent reasoning before feedback.</p><ol class="portfolio-flow"><li><strong>Define</strong> Learning objectives and approved source material</li><li><strong>Draft</strong> Generate or refine possible content and activities</li><li><strong>Review</strong> Check accuracy, relevance, terminology and assessment alignment</li><li><strong>Validate</strong> Human editorial review, SME input where needed, accessibility and functional testing</li><li><strong>Release</strong> Document corrections and approve the final product</li></ol><p class="small">The workflow describes a proposed application to professional certification content. The prototypes use fictional material; no employer's confidential source content is reproduced. No time-saving metrics, formal SME approval or independent compliance certification are claimed.</p></div></details></article></section><section id="practice">
+<p class="kicker">Professional learning product development</p>
+<h2>Transferable instructional design practice</h2>
+<div aria-label="Learning product lifecycle" class="process">
+<div><strong>Analyse</strong>Audience, needs and requirements</div>
+<div><strong>Design</strong>Outcomes, activities and assessment</div>
+<div>
+<strong>Develop</strong>Learning resources and digital content
+          </div>
+<div><strong>Implement</strong>Training, deployment and support</div>
+<div><strong>Evaluate</strong>Feedback, review and refinement</div>
+</div>
+<p class="small">
+          Retrospective ADDIE mapping of existing practice; prototype review
+          also demonstrates iterative design. This is not a claim of formal
+          ADDIE or SAM implementation.
+        </p>
+<p class="toolset"><strong>Established tools:</strong> Moodle · HTML/CSS/JavaScript · WordPress · AEM · Jira · Confluence · ServiceNow · multimedia production. <strong>Recent professional development:</strong> Articulate Rise 360 · Articulate Storyline 360.</p>
+<p class="portfolio-takeaway"><strong>Professional focus:</strong> translate complex subject matter into structured learning, collaborate with specialists, and deliver accurate, accessible resources through controlled production.</p></section>
+</main>
+<footer>
+      Lee Ingleton · Selected learning design work · December 2026
+    </footer>
+<script defer="" src="assets/interview.js"></script></body>
+</html>
