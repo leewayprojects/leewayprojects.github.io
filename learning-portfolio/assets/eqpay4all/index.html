@@ -118,12 +118,42 @@
       .eq-stage-subhead {
         margin: 18px 0 8px;
       }
+      #production-quality .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin: 18px 0;
+      }
       #production-quality .card {
+        display: flex;
+        flex-direction: column;
+        overflow-wrap: anywhere;
         min-width: 0;
         border-top: 3px solid #214f9a;
       }
-      #production-quality .evidence-link {
+      #production-quality .card .evidence-link {
         margin-top: auto;
+      }
+      #production-quality .eq-workflow {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+        margin: 14px 0;
+        padding: 0;
+        list-style: none;
+      }
+      #production-quality .eq-workflow li {
+        margin: 0;
+        padding: 14px;
+        border-top: 2px solid #214f9a;
+        background: #f5f7fb;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+      }
+      #production-quality .eq-workflow strong {
+        display: block;
+        margin-bottom: 5px;
+        color: #214f9a;
       }
       #pilot > .card {
         margin-top: 14px;
@@ -142,8 +172,14 @@
         flex-wrap: wrap;
         gap: 8px 18px;
       }
+      @media (max-width: 900px) {
+        #production-quality .eq-workflow {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
       @media (max-width: 680px) {
-        #production-quality .grid {
+        #production-quality .grid,
+        #production-quality .eq-workflow {
           grid-template-columns: 1fr;
         }
       }
@@ -500,6 +536,42 @@
               >Review dimensions and issue examples →</a
             >
           </article>
+        </div>
+
+        <h3 class="eq-stage-subhead" id="workflow-heading">Production workflow</h3>
+        <ol class="eq-workflow" aria-labelledby="workflow-heading">
+          <li>
+            <strong>Structure</strong> Map partner materials to course
+            sections and outcomes.
+          </li>
+          <li>
+            <strong>Configure</strong> Build Moodle resources, activities
+            and completion conditions.
+          </li>
+          <li>
+            <strong>Document</strong> Write illustrated learner guidance
+            and train partners.
+          </li>
+          <li>
+            <strong>Localise</strong> Coordinate language versions, review
+            and publication.
+          </li>
+        </ol>
+        <p class="small">
+          The consortium supplied subject content. I led the digital
+          implementation and documentation rather than claiming sole
+          authorship of the curriculum or media assets.
+        </p>
+        <p>
+          <a
+            class="evidence-link"
+            href="platform-gallery.html#manual-evidence"
+            >View the original manual screenshots and extended platform
+            evidence →</a
+          >
+        </p>
+
+        <div class="grid compact-cards">
           <article class="card">
             <h3>Project coordination and expenditure</h3>
             <p>
@@ -1040,47 +1112,9 @@
                   </p>
                 </article>
               </div>
-              <h3>Production workflow</h3>
-              <div class="steps">
-                <div class="step">
-                  <strong>Structure</strong>Map partner materials to course
-                  sections and outcomes.
-                </div>
-                <div class="step">
-                  <strong>Configure</strong>Build Moodle resources, activities
-                  and completion conditions.
-                </div>
-                <div class="step">
-                  <strong>Document</strong>Write illustrated learner guidance
-                  and train partners.
-                </div>
-                <div class="step">
-                  <strong>Localise</strong>Coordinate language versions, review
-                  and publication.
-                </div>
-              </div>
-              <p class="small">
-                The consortium supplied subject content. I led the digital
-                implementation and documentation rather than claiming sole
-                authorship of the curriculum or media assets.
-              </p>
-              <p>
-                <a
-                  class="evidence-link"
-                  href="platform-gallery.html#manual-evidence"
-                  >View the original manual screenshots and extended platform
-                  evidence →</a
-                >
-              </p>
-              <p class="small">
-                Source: EqualPay4All Virtual Think Tank and published English
-                Moodle user manual, 2025. Manual designed and authored by Lee
-                Ingleton; graphics by Zoe Karathnasi. Images, when available,
-                are extracts of original project materials, not recreated
-                interfaces.
-              </p>
             </div>
           </details>
+
           <details class="evidence-details" id="translation-review">
             <summary>Translation review and change control</summary>
             <div class="details-content">
